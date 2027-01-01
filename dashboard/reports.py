@@ -71,9 +71,9 @@ def render() -> None:
 
         opt1, opt2 = st.columns(2)
         include_charts = opt1.checkbox("Embed Vector Charts", value=True, help="Adds Risk Reduction, Dataset Comparison, PII Severity, and Utility Retention vector charts.")
-        include_pii = opt1.checkbox("Include PII & Quasi-ID Table", value=True)
-        include_dpdp = opt2.checkbox("Include DPDP Act 2023 Checklist", value=True)
-        include_vuln = opt2.checkbox("Include Vulnerable Record Appendix", value=False, help="Appends top anonymized risk explanations per dataset.")
+        include_pii = opt1.checkbox("PII & Quasi-ID Table", value=True)
+        include_dpdp = opt2.checkbox("DPDP Act 2023 Checklist", value=True)
+        include_vuln = opt2.checkbox("Vulnerable Record Appendix", value=False, help="Appends top anonymized risk explanations per dataset.")
 
         active_theme_accent = "emerald" if str(st.session_state.get("ui_theme", "")).startswith("Emerald") else "purple"
         pdf_theme = st.selectbox(
@@ -220,7 +220,7 @@ def render() -> None:
             st.markdown("#### Individual Anonymized CSV Exports")
             for ds_name, df in mit_datasets.items():
                 st.download_button(
-                    label=f"Download {ds_name}_anonymized.csv ({len(df):,} rows)",
+                    label=f"{ds_name}_anonymized.csv ({len(df):,} rows)",
                     data=df.to_csv(index=False).encode("utf-8"),
                     file_name=f"{ds_name.lower()}_anonymized.csv",
                     mime="text/csv",

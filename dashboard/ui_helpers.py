@@ -196,7 +196,10 @@ def inject_cyber_css(theme_mode: str = "Cyber Purple") -> None:
             border-top: 3px solid {accent};
             border-radius: 12px;
             padding: 14px 16px;
-            min-height: 106px;
+            min-height: 136px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
             transition: transform 0.16s ease, border-color 0.16s ease;
         }}
         .pb-kpi-card:hover {{
@@ -213,7 +216,7 @@ def inject_cyber_css(theme_mode: str = "Cyber Purple") -> None:
         }}
         .pb-kpi-value {{
             color: #F8FAFC;
-            font-size: 1.65rem;
+            font-size: 1.48rem;
             font-weight: 800;
             line-height: 1.15;
         }}

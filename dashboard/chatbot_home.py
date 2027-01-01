@@ -129,10 +129,10 @@ def _render_artifact(artifact: Dict[str, Any], msg_idx: int) -> None:
         o_s, m_s = orig["overall_risk_score"], mit["overall_risk_score"]
         red = round(100.0 * (o_s - m_s) / max(o_s, 0.01), 2) if o_s > 0 else 0.0
         c1, c2, c3, c4 = st.columns(4)
-        c1.metric("Risk Score", f"{m_s} / 100", f"-{red}% (was {o_s})")
-        c2.metric("Uniqueness (k=1)", f"{mit['overall_uniqueness_pct']}%", f"was {orig['overall_uniqueness_pct']}%")
-        c3.metric("Min k", f"{mit['overall_min_k']}", f"was {orig['overall_min_k']}")
-        c4.metric("Utility Retained", f"{util['overall_utility_retention_pct']}%", f"{util['record_retention_pct']}% rows")
+        c1.metric("Risk Score (/100)", f"{m_s}", f"-{red}% (was {o_s})", delta_color="inverse")
+        c2.metric("Uniqueness (k=1)", f"{mit['overall_uniqueness_pct']}%", f"was {orig['overall_uniqueness_pct']}%", delta_color="off")
+        c3.metric("Min k", f"{mit['overall_min_k']}", f"was {orig['overall_min_k']}", delta_color="off")
+        c4.metric("Utility Retained", f"{util['overall_utility_retention_pct']}%", f"{util['record_retention_pct']}% rows", delta_color="off")
 
         # Immediate PDF & ZIP export buttons
         _render_download_buttons(msg_idx, prefix="full_dl")
@@ -341,9 +341,9 @@ def _render_artifact(artifact: Dict[str, Any], msg_idx: int) -> None:
         o_s, m_s = orig["overall_risk_score"], mit["overall_risk_score"]
         red = round(100.0 * (o_s - m_s) / max(o_s, 0.01), 2) if o_s > 0 else 0.0
         c1, c2, c3, c4 = st.columns(4)
-        c1.metric("Risk Score", f"{m_s} / 100", f"-{red}% (was {o_s})")
-        c2.metric("Uniqueness (k=1)", f"{mit['overall_uniqueness_pct']}%", f"was {orig['overall_uniqueness_pct']}%")
-        c3.metric("Min k", f"{mit['overall_min_k']}", f"was {orig['overall_min_k']}")
+        c1.metric("Risk Score (/100)", f"{m_s}", f"-{red}% (was {o_s})", delta_color="inverse")
+        c2.metric("Uniqueness (k=1)", f"{mit['overall_uniqueness_pct']}%", f"was {orig['overall_uniqueness_pct']}%", delta_color="off")
+        c3.metric("Min k", f"{mit['overall_min_k']}", f"was {orig['overall_min_k']}", delta_color="off")
         c4.metric("Utility Retained", f"{util['overall_utility_retention_pct']}%")
 
         fig = go.Figure(
@@ -617,7 +617,7 @@ def _ingest_selected_files(
 
 def _render_attachment_panel() -> None:
     """Render an inline multi-format uploader that auto-runs the entire pipeline once on upload."""
-    with st.expander("+ Upload Database / Files (CSV, Excel, JSON, Parquet, SQLite) or Demo Data", expanded=True):
+    with st.expander("+ Upload Database / Files (CSV, Excel, JSON, Parquet, SQLite) or Demo Data", expanded=False):
         st.caption(
             "Drop **CSV**, **JSON**, or **Parquet** files to **automatically run the full pipeline in one go** "
             "(Excel & SQLite offer quick sheet/table selection first). Once analyzed, identical uploads are **cached** and will not regenerate. "
