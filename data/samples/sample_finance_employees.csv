@@ -1,0 +1,25 @@
+account_id,age,gender,pin_code,city,salary,bonus_band,expense_category
+ACCT-5001,29,Male,411091,Pune,2850000.0,Upper,Cloud Infra
+ACCT-5002,58,Female,682041,Kochi,4200000.0,Upper,Travel
+ACCT-5003,23,Non-Binary,560114,Bengaluru,1650000.0,Mid,Hardware
+ACCT-5004,62,Female,600129,Chennai,3900000.0,Upper,Advisory
+ACCT-5005,47,Male,302035,Jaipur,2400000.0,Upper,Audit
+ACCT-5006,31,Female,400109,Mumbai,1950000.0,Mid,Forensics
+ACCT-5007,32,Male,411014,Pune,1200000.0,Mid,Office Supplies
+ACCT-5008,32,Male,411014,Pune,1215000.0,Mid,Office Supplies
+ACCT-5009,32,Male,411014,Pune,1230000.0,Mid,Office Supplies
+ACCT-5010,32,Male,411014,Pune,1245000.0,Mid,Office Supplies
+ACCT-5011,32,Male,411014,Pune,1260000.0,Mid,Office Supplies
+ACCT-5012,32,Male,411014,Pune,1275000.0,Mid,Office Supplies
+ACCT-5013,28,Female,560034,Bengaluru,,Mid,Team Meals
+ACCT-5014,28,Female,560034,Bengaluru,1365000.0,Mid,Team Meals
+ACCT-5015,28,Female,560034,Bengaluru,1380000.0,Mid,Team Meals
+ACCT-5016,28,Female,560034,Bengaluru,1395000.0,Mid,Team Meals
+ACCT-5017,28,Female,560034,Bengaluru,1410000.0,Mid,Team Meals
+ACCT-5018,28,Female,560034,Bengaluru,1425000.0,Mid,Team Meals
+ACCT-5019,36,Male,500081,Hyderabad,980000.0,Entry,Commute
+ACCT-5020,36,Male,500081,Hyderabad,995000.0,Entry,Commute
+ACCT-5021,36,Male,500081,Hyderabad,1010000.0,Entry,Commute
+ACCT-5022,36,Male,500081,Hyderabad,1025000.0,Entry,Commute
+ACCT-5023,36,Male,500081,Hyderabad,1040000.0,Entry,Commute
+ACCT-5024,36,Male,500081,Hyderabad,1055000.0,Entry,Commute

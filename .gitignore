@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/uploads/
+data/kaggle/*/*
+!data/kaggle/README.md
+data/processed/
+data/anonymized/
+data/blackout_history.db
+reports/*.pdf

@@ -1,0 +1,25 @@
+employee_name,email,phone,age,gender,pin_code,city,department,occupation
+Aarav Kulkarni,aarav.k@blackout-sample.example,+91-9810000101,29,Male,411091,Pune,R&D,Security Architect
+Meera Nair,meera.n@blackout-sample.example,+91-9810000102,58,Female,682041,Kochi,Executive,VP Compliance
+Rohan Deshmukh,rohan.d@blackout-sample.example,+91-9810000103,23,Non-Binary,560114,Bengaluru,AI Labs,ML Researcher
+Priya Iyer,priya.i@blackout-sample.example,+91-9810000104,62,Female,600129,Chennai,Legal,General Counsel
+Kabir Sharma,kabir.s@blackout-sample.example,+91-9810000105,47,Male,302035,Jaipur,Finance,Treasury Lead
+Zoya Khan,zoya.k@blackout-sample.example,+91-9810000106,31,Female,400109,Mumbai,Risk,Fraud Analyst
+Dev Synth11,dev.synth11@blackout-sample.example,+91-9810000107,32,Male,411014,Pune,Engineering,Software Engineer
+Neha Synth12,neha.synth12@blackout-sample.example,+91-9810000108,32,Male,411014,Pune,Engineering,Software Engineer
+Siddharth Synth13,siddharth.synth13@blackout-sample.example,+91-9810000109,32,Male,411014,Pune,Engineering,Software Engineer
+Ananya Synth14,ananya.synth14@blackout-sample.example,+91-9810000110,32,Male,411014,Pune,Engineering,Software Engineer
+Vikram Synth15,,+91-9810000111,32,Male,411014,Pune,Engineering,Software Engineer
+Tara Synth16,tara.synth16@blackout-sample.example,+91-9810000112,32,Male,411014,Pune,Engineering,Software Engineer
+Dev Synth21,dev.synth21@blackout-sample.example,+91-9810000113,28,Female,560034,Bengaluru,Product,Product Analyst
+Neha Synth22,neha.synth22@blackout-sample.example,+91-9810000114,28,Female,560034,Bengaluru,Product,Product Analyst
+Siddharth Synth23,siddharth.synth23@blackout-sample.example,+91-9810000115,28,Female,560034,Bengaluru,Product,Product Analyst
+Ananya Synth24,ananya.synth24@blackout-sample.example,+91-9810000116,28,Female,560034,Bengaluru,Product,Product Analyst
+Vikram Synth25,vikram.synth25@blackout-sample.example,+91-9810000117,28,Female,560034,Bengaluru,Product,Product Analyst
+Tara Synth26,,+91-9810000118,28,Female,560034,Bengaluru,Product,Product Analyst
+Dev Synth31,dev.synth31@blackout-sample.example,+91-9810000119,36,Male,500081,Hyderabad,Operations,Ops Specialist
+Neha Synth32,neha.synth32@blackout-sample.example,+91-9810000120,36,Male,500081,Hyderabad,Operations,Ops Specialist
+Siddharth Synth33,siddharth.synth33@blackout-sample.example,+91-9810000121,36,Male,500081,Hyderabad,Operations,Ops Specialist
+Ananya Synth34,ananya.synth34@blackout-sample.example,+91-9810000122,36,Male,500081,Hyderabad,Operations,Ops Specialist
+Vikram Synth35,vikram.synth35@blackout-sample.example,+91-9810000123,36,Male,500081,Hyderabad,Operations,Ops Specialist
+Tara Synth36,tara.synth36@blackout-sample.example,+91-9810000124,36,Male,500081,Hyderabad,Operations,Ops Specialist

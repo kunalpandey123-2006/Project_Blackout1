@@ -1,0 +1,25 @@
+badge_id,age,gender,pin_code,city,access_zone,entry_pattern,clearance_level
+BADGE-901,29,Male,411091,Pune,Vault Wing,Late Night,L5
+BADGE-902,58,Female,682041,Kochi,Board Room,Early Morning,L5
+BADGE-903,23,Non-Binary,560114,Bengaluru,GPU Bunker,Late Night,L4
+BADGE-904,62,Female,600129,Chennai,Legal Archive,Office Hours,L5
+BADGE-905,47,Male,302035,Jaipur,Treasury Cage,Office Hours,L4
+BADGE-906,31,Female,400109,Mumbai,SOC Floor,Night Shift,L4
+BADGE-907,32,Male,411014,Pune,Main Floor,Office Hours,L2
+BADGE-908,32,Male,411014,Pune,Main Floor,Office Hours,L2
+BADGE-909,32,Male,411014,Pune,Main Floor,Office Hours,L2
+BADGE-910,32,Male,411014,Pune,Main Floor,Office Hours,L2
+BADGE-911,32,Male,411014,Pune,Main Floor,Office Hours,L2
+BADGE-912,32,Male,411014,Pune,Main Floor,Office Hours,L2
+BADGE-913,28,Female,560034,Bengaluru,Tech Hub,Office Hours,L2
+BADGE-914,28,Female,560034,Bengaluru,Tech Hub,Office Hours,L2
+BADGE-915,28,Female,560034,Bengaluru,Tech Hub,Office Hours,L2
+BADGE-916,28,Female,560034,Bengaluru,Tech Hub,Office Hours,L2
+BADGE-917,28,Female,560034,Bengaluru,Tech Hub,Office Hours,L2
+BADGE-918,28,Female,560034,Bengaluru,Tech Hub,Office Hours,L2
+BADGE-919,36,Male,500081,Hyderabad,Ops Wing,Shift Day,L1
+BADGE-920,36,Male,500081,Hyderabad,Ops Wing,Shift Day,L1
+BADGE-921,36,Male,500081,Hyderabad,Ops Wing,Shift Day,L1
+BADGE-922,36,Male,500081,Hyderabad,Ops Wing,Shift Day,L1
+BADGE-923,36,Male,500081,Hyderabad,Ops Wing,Shift Day,L1
+BADGE-924,36,Male,500081,Hyderabad,Ops Wing,Shift Day,L1

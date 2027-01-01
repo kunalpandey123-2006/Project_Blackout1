@@ -1,0 +1,1201 @@
+Txn_ID,Account reference,Age,PIN code,City,Income band,Transaction category,Transaction amount,Billing_Email
+FIN-00001,ACCT-2702140,24,600017,Chennai,10L - 18L,Specialty Pharmacy,901.14,
+FIN-00002,ACCT-2702206,22,600001,Chennai,18L - 30L,Fine Dining,584.25,
+FIN-00003,ACCT-2701356,43,302004,Jaipur,< 3L,Wellness Clinic,1276.79,zansi.kuruvilla.356@synth-blackout.example
+FIN-00004,ACCT-2701427,20,600020,Chennai,3L - 6L,Artisan Coffee,2593.15,
+FIN-00005,ACCT-2701550,58,500095,Hyderabad,6L - 10L,Wellness Clinic,19149.45,nimrat.chaudhari.550@synth-blackout.example
+FIN-00006,ACCT-2701935,21,302001,Jaipur,10L - 18L,Artisan Coffee,1019.76,tarak.sibal.935@synth-blackout.example
+FIN-00007,ACCT-2702186,20,302004,Jaipur,3L - 6L,Wellness Clinic,2432.07,
+FIN-00008,ACCT-2702317,58,500098,Hyderabad,30L - 50L,Quick Service,89657.63,ayush.vaidya.1317@synth-blackout.example
+FIN-00009,ACCT-2701415,19,302039,Jaipur,18L - 30L,Wellness Clinic,93549.34,
+FIN-00010,ACCT-2701018,34,600020,Chennai,3L - 6L,Specialty Pharmacy,2013.29,eshana.soni.18@synth-blackout.example
+FIN-00011,ACCT-2701007,43,682001,Kochi,6L - 10L,Artisan Coffee,1940.42,
+FIN-00012,ACCT-2701891,40,400072,Mumbai,< 3L,Electronics Hub,1290.03,
+FIN-00013,ACCT-2702286,58,500095,Hyderabad,50L+,Diagnostic Lab,47349.48,
+FIN-00014,ACCT-2701849,35,302001,Jaipur,10L - 18L,Quick Service,5657.19,
+FIN-00015,ACCT-2701131,61,500096,Hyderabad,3L - 6L,Diagnostic Lab,40890.61,
+FIN-00016,ACCT-2701547,36,302001,Jaipur,6L - 10L,Electronics Hub,614.11,
+FIN-00017,ACCT-2701247,32,682016,Kochi,3L - 6L,Specialty Pharmacy,1034.67,eta.sem.247@synth-blackout.example
+FIN-00018,ACCT-2701638,26,682030,Kochi,< 3L,Artisan Coffee,1666.32,
+FIN-00019,ACCT-2702232,74,682041,Kochi,10L - 18L,Electronics Hub,73629.26,tanmayi.balan.1232@synth-blackout.example
+FIN-00020,ACCT-2701388,58,600128,Chennai,18L - 30L,Fine Dining,32284.64,
+FIN-00021,ACCT-2701358,28,302020,Jaipur,6L - 10L,Quick Service,1779.97,maanas.bajwa.358@synth-blackout.example
+FIN-00022,ACCT-2701408,34,411014,Pune,< 3L,Electronics Hub,803.86,anthony.sarna.408@synth-blackout.example
+FIN-00023,ACCT-2701348,21,600127,Chennai,50L+,Fine Dining,64366.69,
+FIN-00024,ACCT-2702024,39,560037,Bengaluru,3L - 6L,Home Essentials,2621.51,yashica.madan.1024@synth-blackout.example
+FIN-00025,ACCT-2701000,58,560114,Bengaluru,10L - 18L,Artisan Coffee,38109.81,
+FIN-00026,ACCT-2702124,67,560119,Bengaluru,6L - 10L,Wellness Clinic,52542.64,
+FIN-00027,ACCT-2701473,30,110025,Delhi,3L - 6L,Quick Service,2218.16,faras.raj.473@synth-blackout.example
+FIN-00028,ACCT-2701156,34,682020,Kochi,3L - 6L,Diagnostic Lab,301.89,yagnesh.tandon.156@synth-blackout.example
+FIN-00029,ACCT-2702298,26,500001,Hyderabad,3L - 6L,Specialty Pharmacy,3101.78,
+FIN-00030,ACCT-2702150,33,560103,Bengaluru,< 3L,Wellness Clinic,1337.99,
+FIN-00031,ACCT-2701822,20,560066,Bengaluru,10L - 18L,Specialty Pharmacy,1444.61,
+FIN-00032,ACCT-2702196,20,400053,Mumbai,18L - 30L,Electronics Hub,694.19,
+FIN-00033,ACCT-2701172,32,110025,Delhi,6L - 10L,Home Essentials,1452.06,
+FIN-00034,ACCT-2701438,32,560001,Bengaluru,6L - 10L,Luxury Boutique,5420.26,
+FIN-00035,ACCT-2702072,20,411057,Pune,6L - 10L,Fine Dining,1371.38,yashodhara.dora.1072@synth-blackout.example
+FIN-00036,ACCT-2702060,55,600096,Chennai,6L - 10L,Diagnostic Lab,757.79,aarna.kota.1060@synth-blackout.example
+FIN-00037,ACCT-2702203,61,400105,Mumbai,10L - 18L,Electronics Hub,81842.41,
+FIN-00038,ACCT-2702088,25,682020,Kochi,3L - 6L,Luxury Boutique,1692.78,devansh.sawhney.1088@synth-blackout.example
+FIN-00039,ACCT-2701579,51,682020,Kochi,6L - 10L,Organic Grocery,1316.66,
+FIN-00040,ACCT-2701287,67,400105,Mumbai,50L+,Quick Service,86011.42,amruta.jani.287@synth-blackout.example
+FIN-00041,ACCT-2701680,74,302039,Jaipur,6L - 10L,Wellness Clinic,52754.73,
+FIN-00042,ACCT-2701410,28,500081,Hyderabad,6L - 10L,Wellness Clinic,1022.24,
+FIN-00043,ACCT-2701567,30,560103,Bengaluru,18L - 30L,Home Essentials,1170.43,samesh.kata.567@synth-blackout.example
+FIN-00044,ACCT-2701459,43,411045,Pune,< 3L,Quick Service,5084.82,
+FIN-00045,ACCT-2701273,34,560037,Bengaluru,6L - 10L,Organic Grocery,1479.83,
+FIN-00046,ACCT-2701814,38,682016,Kochi,10L - 18L,Electronics Hub,2489.98,yochana.ramakrishnan.814@synth-blackout.example
+FIN-00047,ACCT-2701964,41,400053,Mumbai,3L - 6L,Organic Grocery,1665.83,victor.palan.964@synth-blackout.example
+FIN-00048,ACCT-2701319,31,400072,Mumbai,6L - 10L,Fine Dining,1639.69,
+FIN-00049,ACCT-2701217,61,110094,Delhi,10L - 18L,Fine Dining,66339.15,damyanti.kari.217@synth-blackout.example
+FIN-00050,ACCT-2701439,20,682001,Kochi,10L - 18L,Fine Dining,1306.45,
+FIN-00051,ACCT-2702003,31,560034,Bengaluru,3L - 6L,Luxury Boutique,1826.19,widisha.bawa.1003@synth-blackout.example
+FIN-00052,ACCT-2701031,25,400050,Mumbai,3L - 6L,Diagnostic Lab,1309.58,
+FIN-00053,ACCT-2701236,25,110016,Delhi,6L - 10L,Specialty Pharmacy,2740.92,
+FIN-00054,ACCT-2701730,21,682020,Kochi,6L - 10L,Diagnostic Lab,2686.76,
+FIN-00055,ACCT-2701779,37,560103,Bengaluru,6L - 10L,Artisan Coffee,1402.0,
+FIN-00056,ACCT-2701899,26,411038,Pune,6L - 10L,Specialty Pharmacy,1400.72,neha.vora.899@synth-blackout.example
+FIN-00057,ACCT-2701411,33,560103,Bengaluru,6L - 10L,Organic Grocery,2060.06,
+FIN-00058,ACCT-2702375,71,682042,Kochi,10L - 18L,Artisan Coffee,90602.07,
+FIN-00059,ACCT-2701507,61,500084,Hyderabad,6L - 10L,Specialty Pharmacy,1112.92,
+FIN-00060,ACCT-2702208,24,400093,Mumbai,10L - 18L,Fine Dining,976.06,
+FIN-00061,ACCT-2701002,71,560117,Bengaluru,< 3L,Flight Booking,95903.66,ekantika.ravi.2@synth-blackout.example
+FIN-00062,ACCT-2701340,35,560037,Bengaluru,6L - 10L,Artisan Coffee,761.43,
+FIN-00063,ACCT-2701296,20,400050,Mumbai,10L - 18L,Diagnostic Lab,1111.52,
+FIN-00064,ACCT-2701575,24,411001,Pune,3L - 6L,Specialty Pharmacy,586.82,arya.narang.575@synth-blackout.example
+FIN-00065,ACCT-2701311,64,500096,Hyderabad,50L+,Specialty Pharmacy,44768.15,bhavna.zacharia.311@synth-blackout.example
+FIN-00066,ACCT-2701620,44,302004,Jaipur,3L - 6L,Quick Service,1840.91,
+FIN-00067,ACCT-2702262,26,560001,Bengaluru,< 3L,Quick Service,2857.48,
+FIN-00068,ACCT-2702251,21,560111,Bengaluru,50L+,Diagnostic Lab,14290.79,
+FIN-00069,ACCT-2701020,20,560103,Bengaluru,6L - 10L,Diagnostic Lab,1729.72,
+FIN-00070,ACCT-2701636,36,560078,Bengaluru,< 3L,Wellness Clinic,857.65,leena.mand.636@synth-blackout.example
+FIN-00071,ACCT-2702254,28,110001,Delhi,18L - 30L,Wellness Clinic,5048.94,
+FIN-00072,ACCT-2701096,31,400053,Mumbai,6L - 10L,Diagnostic Lab,5527.08,
+FIN-00073,ACCT-2701536,37,400072,Mumbai,6L - 10L,Wellness Clinic,1273.42,
+FIN-00074,ACCT-2701759,33,682016,Kochi,6L - 10L,Artisan Coffee,5099.14,
+FIN-00075,ACCT-2701389,20,400072,Mumbai,6L - 10L,Diagnostic Lab,1108.41,
+FIN-00076,ACCT-2701780,35,400093,Mumbai,6L - 10L,Artisan Coffee,962.01,
+FIN-00077,ACCT-2701249,30,500001,Hyderabad,3L - 6L,Wellness Clinic,5314.9,azaan.mitter.249@synth-blackout.example
+FIN-00078,ACCT-2701546,42,400076,Mumbai,< 3L,Luxury Boutique,3443.43,
+FIN-00079,ACCT-2701876,40,500016,Hyderabad,3L - 6L,Specialty Pharmacy,485.7,
+FIN-00080,ACCT-2701678,58,411097,Pune,18L - 30L,Fine Dining,65686.34,
+FIN-00081,ACCT-2701050,30,600001,Chennai,3L - 6L,Home Essentials,2413.0,
+FIN-00082,ACCT-2701651,21,302037,Jaipur,6L - 10L,Specialty Pharmacy,98018.45,
+FIN-00083,ACCT-2701912,74,682041,Kochi,18L - 30L,EV Charging,56259.28,
+FIN-00084,ACCT-2701699,20,302015,Jaipur,3L - 6L,Organic Grocery,2588.82,osha.subramanian.699@synth-blackout.example
+FIN-00085,ACCT-2701272,67,500095,Hyderabad,10L - 18L,Diagnostic Lab,66154.46,
+FIN-00086,ACCT-2701957,32,600017,Chennai,10L - 18L,Specialty Pharmacy,1035.92,
+FIN-00087,ACCT-2701366,29,682030,Kochi,6L - 10L,Specialty Pharmacy,1720.2,
+FIN-00088,ACCT-2702371,32,400093,Mumbai,3L - 6L,Specialty Pharmacy,632.65,anita.mital.1371@synth-blackout.example
+FIN-00089,ACCT-2702109,26,560037,Bengaluru,3L - 6L,Diagnostic Lab,2476.39,tarak.sule.1109@synth-blackout.example
+FIN-00090,ACCT-2702204,34,411038,Pune,3L - 6L,Diagnostic Lab,607.86,
+FIN-00091,ACCT-2702313,67,110094,Delhi,3L - 6L,Fine Dining,28356.72,
+FIN-00092,ACCT-2701628,29,600096,Chennai,18L - 30L,Fine Dining,1990.65,
+FIN-00093,ACCT-2702129,58,400109,Mumbai,18L - 30L,EV Charging,18895.54,
+FIN-00094,ACCT-2701817,24,302015,Jaipur,18L - 30L,Artisan Coffee,9705.5,gagan.das.817@synth-blackout.example
+FIN-00095,ACCT-2701775,42,560103,Bengaluru,3L - 6L,Artisan Coffee,1381.12,advik.dasgupta.775@synth-blackout.example
+FIN-00096,ACCT-2701364,60,682001,Kochi,10L - 18L,Luxury Boutique,1817.05,aayush.prakash.364@synth-blackout.example
+FIN-00097,ACCT-2701144,41,110001,Delhi,3L - 6L,Electronics Hub,1174.21,
+FIN-00098,ACCT-2701258,23,110048,Delhi,3L - 6L,Organic Grocery,4110.97,
+FIN-00099,ACCT-2701342,36,411038,Pune,3L - 6L,Home Essentials,1519.19,
+FIN-00100,ACCT-2701605,26,110025,Delhi,10L - 18L,Organic Grocery,2323.16,
+FIN-00101,ACCT-2702349,40,400076,Mumbai,10L - 18L,Luxury Boutique,349.53,avi.buch.1349@synth-blackout.example
+FIN-00102,ACCT-2702153,32,560066,Bengaluru,6L - 10L,Home Essentials,2582.34,
+FIN-00103,ACCT-2702209,45,411014,Pune,18L - 30L,Quick Service,1441.64,
+FIN-00104,ACCT-2701969,32,110001,Delhi,3L - 6L,Electronics Hub,753.81,
+FIN-00105,ACCT-2701029,27,560078,Bengaluru,6L - 10L,Fine Dining,797.9,
+FIN-00106,ACCT-2701713,67,400112,Mumbai,18L - 30L,Artisan Coffee,59479.45,
+FIN-00107,ACCT-2701827,33,302020,Jaipur,6L - 10L,Fine Dining,1474.87,
+FIN-00108,ACCT-2701317,29,560066,Bengaluru,6L - 10L,Quick Service,2703.02,amrita.madan.317@synth-blackout.example
+FIN-00109,ACCT-2701409,47,682018,Kochi,3L - 6L,Fine Dining,899.9,
+FIN-00110,ACCT-2701385,26,411045,Pune,6L - 10L,Luxury Boutique,1459.95,
+FIN-00111,ACCT-2701665,58,411097,Pune,18L - 30L,Electronics Hub,35955.04,laksh.hegde.665@synth-blackout.example
+FIN-00112,ACCT-2702066,33,600020,Chennai,3L - 6L,Home Essentials,1034.54,
+FIN-00113,ACCT-2701504,31,600042,Chennai,6L - 10L,Diagnostic Lab,564.33,
+FIN-00114,ACCT-2702301,31,600042,Chennai,3L - 6L,Home Essentials,2213.02,oeshi.sur.1301@synth-blackout.example
+FIN-00115,ACCT-2702342,38,411045,Pune,6L - 10L,Diagnostic Lab,366.46,
+FIN-00116,ACCT-2701108,19,400107,Mumbai,18L - 30L,Specialty Pharmacy,17321.4,
+FIN-00117,ACCT-2702261,50,400001,Mumbai,3L - 6L,Artisan Coffee,5019.46,zashil.mannan.1261@synth-blackout.example
+FIN-00118,ACCT-2702276,35,600001,Chennai,3L - 6L,Fine Dining,852.24,
+FIN-00119,ACCT-2701350,74,500095,Hyderabad,50L+,Wellness Clinic,35739.69,lakshmi.chaudhari.350@synth-blackout.example
+FIN-00120,ACCT-2701367,21,411094,Pune,< 3L,EV Charging,40198.58,shravya.mitra.367@synth-blackout.example
+FIN-00121,ACCT-2702189,26,400053,Mumbai,3L - 6L,Organic Grocery,1590.23,
+FIN-00122,ACCT-2701268,74,560119,Bengaluru,18L - 30L,Diagnostic Lab,74424.46,
+FIN-00123,ACCT-2701672,37,411057,Pune,6L - 10L,Home Essentials,1051.65,
+FIN-00124,ACCT-2702365,29,110048,Delhi,18L - 30L,Specialty Pharmacy,1789.4,kai.dora.1365@synth-blackout.example
+FIN-00125,ACCT-2701846,33,302015,Jaipur,10L - 18L,Organic Grocery,165.64,
+FIN-00126,ACCT-2701673,74,110099,Delhi,50L+,Electronics Hub,86952.64,harrison.barad.673@synth-blackout.example
+FIN-00127,ACCT-2701051,19,560117,Bengaluru,3L - 6L,Cloud SaaS,20686.9,
+FIN-00128,ACCT-2702116,30,411001,Pune,10L - 18L,Fine Dining,1826.4,dalaja.morar.1116@synth-blackout.example
+FIN-00129,ACCT-2701770,32,682030,Kochi,3L - 6L,Electronics Hub,1779.56,
+FIN-00130,ACCT-2701825,27,682001,Kochi,6L - 10L,Organic Grocery,1165.53,
+FIN-00131,ACCT-2701200,36,560037,Bengaluru,6L - 10L,Luxury Boutique,1481.77,prisha.nori.200@synth-blackout.example
+FIN-00132,ACCT-2701942,28,411014,Pune,3L - 6L,Specialty Pharmacy,1229.21,
+FIN-00133,ACCT-2701516,34,302020,Jaipur,3L - 6L,Organic Grocery,2434.27,jai.biswas.516@synth-blackout.example
+FIN-00134,ACCT-2701952,26,682001,Kochi,3L - 6L,Organic Grocery,6346.84,pavani.buch.952@synth-blackout.example
+FIN-00135,ACCT-2701714,35,411038,Pune,3L - 6L,Quick Service,629.19,
+FIN-00136,ACCT-2702146,74,411097,Pune,3L - 6L,Metro Transit,44884.85,
+FIN-00137,ACCT-2701460,44,110075,Delhi,3L - 6L,Luxury Boutique,1205.71,
+FIN-00138,ACCT-2701521,64,400107,Mumbai,3L - 6L,Luxury Boutique,47630.37,alexander.pau.521@synth-blackout.example
+FIN-00139,ACCT-2702361,35,600017,Chennai,10L - 18L,Electronics Hub,2254.87,
+FIN-00140,ACCT-2702173,26,500032,Hyderabad,3L - 6L,Quick Service,759.34,
+FIN-00141,ACCT-2701681,33,682016,Kochi,18L - 30L,Wellness Clinic,871.73,turvi.mane.681@synth-blackout.example
+FIN-00142,ACCT-2702053,39,400072,Mumbai,10L - 18L,Luxury Boutique,1855.46,
+FIN-00143,ACCT-2701602,28,302001,Jaipur,3L - 6L,Wellness Clinic,1024.92,harshil.randhawa.602@synth-blackout.example
+FIN-00144,ACCT-2701100,34,302017,Jaipur,3L - 6L,Fine Dining,6175.37,umang.joshi.100@synth-blackout.example
+FIN-00145,ACCT-2702154,61,302035,Jaipur,50L+,Home Essentials,37131.6,
+FIN-00146,ACCT-2701869,20,411018,Pune,6L - 10L,Electronics Hub,849.64,ekaraj.bobal.869@synth-blackout.example
+FIN-00147,ACCT-2701615,39,682016,Kochi,10L - 18L,Home Essentials,756.28,alka.ramanathan.615@synth-blackout.example
+FIN-00148,ACCT-2701802,64,500096,Hyderabad,< 3L,Luxury Boutique,40244.29,
+FIN-00149,ACCT-2701443,67,500096,Hyderabad,10L - 18L,Specialty Pharmacy,17916.61,
+FIN-00150,ACCT-2701585,30,110001,Delhi,10L - 18L,Wellness Clinic,1877.53,omisha.jain.585@synth-blackout.example
+FIN-00151,ACCT-2701675,20,560034,Bengaluru,6L - 10L,Organic Grocery,269.83,leena.chadha.675@synth-blackout.example
+FIN-00152,ACCT-2701526,20,682018,Kochi,10L - 18L,Home Essentials,5237.2,
+FIN-00153,ACCT-2701376,26,600017,Chennai,3L - 6L,Artisan Coffee,1100.87,naveen.sami.376@synth-blackout.example
+FIN-00154,ACCT-2701104,25,600042,Chennai,10L - 18L,Electronics Hub,2266.14,chandresh.hari.104@synth-blackout.example
+FIN-00155,ACCT-2701789,23,600017,Chennai,6L - 10L,Luxury Boutique,1532.61,
+FIN-00156,ACCT-2702006,39,110075,Delhi,10L - 18L,Artisan Coffee,1224.66,libni.issac.1006@synth-blackout.example
+FIN-00157,ACCT-2702319,21,500098,Hyderabad,10L - 18L,Artisan Coffee,42954.86,ronith.ravel.1319@synth-blackout.example
+FIN-00158,ACCT-2701893,38,411057,Pune,10L - 18L,Diagnostic Lab,1063.62,mugdha.kumer.893@synth-blackout.example
+FIN-00159,ACCT-2701501,42,400076,Mumbai,6L - 10L,Electronics Hub,1400.35,ladli.contractor.501@synth-blackout.example
+FIN-00160,ACCT-2701291,61,400112,Mumbai,10L - 18L,Electronics Hub,54500.04,
+FIN-00161,ACCT-2701476,43,600017,Chennai,< 3L,Fine Dining,4084.17,
+FIN-00162,ACCT-2701976,40,560037,Bengaluru,10L - 18L,Specialty Pharmacy,2133.6,
+FIN-00163,ACCT-2702205,67,560117,Bengaluru,18L - 30L,Streaming Media,77203.59,
+FIN-00164,ACCT-2701694,25,411045,Pune,6L - 10L,Diagnostic Lab,929.22,
+FIN-00165,ACCT-2702147,23,400072,Mumbai,18L - 30L,Diagnostic Lab,3888.34,
+FIN-00166,ACCT-2701581,37,110001,Delhi,3L - 6L,Organic Grocery,855.45,
+FIN-00167,ACCT-2702097,67,110098,Delhi,< 3L,Cloud SaaS,45371.61,ganga.behl.1097@synth-blackout.example
+FIN-00168,ACCT-2701433,38,302017,Jaipur,3L - 6L,Diagnostic Lab,2303.62,vincent.sachar.433@synth-blackout.example
+FIN-00169,ACCT-2701850,42,110025,Delhi,6L - 10L,Electronics Hub,1701.64,
+FIN-00170,ACCT-2701765,38,400072,Mumbai,3L - 6L,Wellness Clinic,1391.24,
+FIN-00171,ACCT-2701660,20,682018,Kochi,3L - 6L,Quick Service,4375.43,
+FIN-00172,ACCT-2702225,41,560001,Bengaluru,3L - 6L,Artisan Coffee,2573.97,isaiah.arya.1225@synth-blackout.example
+FIN-00173,ACCT-2701081,33,682018,Kochi,6L - 10L,Home Essentials,1268.82,ridhi.thakur.81@synth-blackout.example
+FIN-00174,ACCT-2701176,40,600113,Chennai,3L - 6L,Wellness Clinic,2462.92,
+FIN-00175,ACCT-2701938,74,411097,Pune,30L - 50L,Quick Service,34979.77,
+FIN-00176,ACCT-2701322,67,682044,Kochi,30L - 50L,Artisan Coffee,83270.83,
+FIN-00177,ACCT-2702331,30,600017,Chennai,18L - 30L,Luxury Boutique,2679.37,
+FIN-00178,ACCT-2701737,34,302001,Jaipur,6L - 10L,Home Essentials,1972.26,
+FIN-00179,ACCT-2702207,29,682016,Kochi,18L - 30L,Home Essentials,826.78,
+FIN-00180,ACCT-2702228,50,682030,Kochi,3L - 6L,Specialty Pharmacy,124.58,
+FIN-00181,ACCT-2701436,33,110001,Delhi,18L - 30L,Specialty Pharmacy,1064.75,
+FIN-00182,ACCT-2702101,58,411097,Pune,10L - 18L,Artisan Coffee,67508.12,
+FIN-00183,ACCT-2702354,30,110048,Delhi,18L - 30L,Organic Grocery,751.33,
+FIN-00184,ACCT-2702012,34,411057,Pune,6L - 10L,Quick Service,462.73,
+FIN-00185,ACCT-2701865,21,500098,Hyderabad,30L - 50L,Organic Grocery,92583.66,frederick.raja.865@synth-blackout.example
+FIN-00186,ACCT-2701753,55,500016,Hyderabad,3L - 6L,Specialty Pharmacy,4012.27,chakrika.sehgal.753@synth-blackout.example
+FIN-00187,ACCT-2701804,28,560034,Bengaluru,3L - 6L,Organic Grocery,1990.65,
+FIN-00188,ACCT-2701088,19,560114,Bengaluru,6L - 10L,Metro Transit,60505.73,harrison.gour.88@synth-blackout.example
+FIN-00189,ACCT-2701037,25,600113,Chennai,10L - 18L,Luxury Boutique,788.92,
+FIN-00190,ACCT-2701241,71,560117,Bengaluru,30L - 50L,EV Charging,56271.37,
+FIN-00191,ACCT-2702048,35,600113,Chennai,6L - 10L,Electronics Hub,981.99,
+FIN-00192,ACCT-2701397,29,500001,Hyderabad,10L - 18L,Home Essentials,1367.62,
+FIN-00193,ACCT-2701733,26,400001,Mumbai,3L - 6L,Quick Service,461.59,robert.dutt.733@synth-blackout.example
+FIN-00194,ACCT-2701250,19,110094,Delhi,50L+,Metro Transit,54822.16,
+FIN-00195,ACCT-2701151,21,302035,Jaipur,6L - 10L,Electronics Hub,68940.56,
+FIN-00196,ACCT-2701686,25,302020,Jaipur,< 3L,Fine Dining,540.41,
+FIN-00197,ACCT-2702352,31,302020,Jaipur,6L - 10L,Electronics Hub,3316.45,
+FIN-00198,ACCT-2702348,28,110001,Delhi,18L - 30L,Diagnostic Lab,1148.42,mahika.dada.1348@synth-blackout.example
+FIN-00199,ACCT-2701105,29,500016,Hyderabad,3L - 6L,Electronics Hub,3509.75,
+FIN-00200,ACCT-2701919,27,682016,Kochi,10L - 18L,Wellness Clinic,1796.77,
+FIN-00201,ACCT-2701120,49,400072,Mumbai,10L - 18L,Luxury Boutique,981.48,ryan.nagi.120@synth-blackout.example
+FIN-00202,ACCT-2701165,32,682030,Kochi,3L - 6L,Artisan Coffee,639.53,ronith.sura.165@synth-blackout.example
+FIN-00203,ACCT-2702306,61,110094,Delhi,30L - 50L,Luxury Boutique,52500.17,tanveer.tank.1306@synth-blackout.example
+FIN-00204,ACCT-2702106,41,600020,Chennai,6L - 10L,Fine Dining,1008.24,anmol.karpe.1106@synth-blackout.example
+FIN-00205,ACCT-2701428,20,682016,Kochi,3L - 6L,Organic Grocery,521.46,
+FIN-00206,ACCT-2701189,30,302001,Jaipur,3L - 6L,Wellness Clinic,1105.43,matthew.khare.189@synth-blackout.example
+FIN-00207,ACCT-2701907,34,560066,Bengaluru,3L - 6L,Diagnostic Lab,961.63,ojas.sangha.907@synth-blackout.example
+FIN-00208,ACCT-2702014,20,500016,Hyderabad,3L - 6L,Diagnostic Lab,4538.62,
+FIN-00209,ACCT-2701164,61,302039,Jaipur,30L - 50L,Flight Booking,25549.91,
+FIN-00210,ACCT-2701469,35,400072,Mumbai,6L - 10L,Artisan Coffee,749.47,oliver.mander.469@synth-blackout.example
+FIN-00211,ACCT-2701284,20,110001,Delhi,10L - 18L,Electronics Hub,4147.29,advika.parmar.284@synth-blackout.example
+FIN-00212,ACCT-2701639,28,682018,Kochi,3L - 6L,Home Essentials,3018.19,
+FIN-00213,ACCT-2702128,31,400053,Mumbai,18L - 30L,Home Essentials,2174.25,yagnesh.buch.1128@synth-blackout.example
+FIN-00214,ACCT-2701996,37,302015,Jaipur,< 3L,Fine Dining,3628.53,
+FIN-00215,ACCT-2702327,64,110099,Delhi,3L - 6L,Wellness Clinic,16829.21,forum.kar.1327@synth-blackout.example
+FIN-00216,ACCT-2702078,27,682020,Kochi,10L - 18L,Electronics Hub,2064.91,
+FIN-00217,ACCT-2701103,20,500016,Hyderabad,6L - 10L,Specialty Pharmacy,1321.57,bishakha.sem.103@synth-blackout.example
+FIN-00218,ACCT-2702092,61,400105,Mumbai,50L+,Flight Booking,30067.85,zinal.shan.1092@synth-blackout.example
+FIN-00219,ACCT-2701984,28,400076,Mumbai,10L - 18L,Luxury Boutique,849.11,
+FIN-00220,ACCT-2701974,19,400105,Mumbai,6L - 10L,Artisan Coffee,40027.93,
+FIN-00221,ACCT-2701535,20,411045,Pune,< 3L,Electronics Hub,654.59,
+FIN-00222,ACCT-2701378,40,411014,Pune,3L - 6L,Organic Grocery,845.2,
+FIN-00223,ACCT-2702214,30,110019,Delhi,6L - 10L,Electronics Hub,2611.98,
+FIN-00224,ACCT-2701004,58,682041,Kochi,18L - 30L,Artisan Coffee,38608.89,
+FIN-00225,ACCT-2702280,19,682044,Kochi,6L - 10L,EV Charging,43935.15,
+FIN-00226,ACCT-2702157,41,500001,Hyderabad,3L - 6L,Quick Service,5345.48,
+FIN-00227,ACCT-2702374,39,400001,Mumbai,6L - 10L,Fine Dining,1191.12,harish.saraf.1374@synth-blackout.example
+FIN-00228,ACCT-2701518,34,600096,Chennai,10L - 18L,Artisan Coffee,459.53,
+FIN-00229,ACCT-2701863,57,400076,Mumbai,< 3L,Quick Service,2465.52,
+FIN-00230,ACCT-2702013,35,302004,Jaipur,10L - 18L,Home Essentials,2003.8,
+FIN-00231,ACCT-2701222,28,411001,Pune,6L - 10L,Artisan Coffee,1988.79,
+FIN-00232,ACCT-2701566,22,682018,Kochi,3L - 6L,Home Essentials,2570.44,ayaan.padmanabhan.566@synth-blackout.example
+FIN-00233,ACCT-2702364,53,600001,Chennai,3L - 6L,Quick Service,1095.0,geetika.dayal.1364@synth-blackout.example
+FIN-00234,ACCT-2702314,33,560034,Bengaluru,6L - 10L,Specialty Pharmacy,4377.12,warinder.muni.1314@synth-blackout.example
+FIN-00235,ACCT-2702055,40,400050,Mumbai,3L - 6L,Home Essentials,2451.44,
+FIN-00236,ACCT-2701553,23,400093,Mumbai,6L - 10L,Luxury Boutique,10047.69,
+FIN-00237,ACCT-2702218,21,411092,Pune,18L - 30L,Fine Dining,26895.99,
+FIN-00238,ACCT-2701225,40,682020,Kochi,18L - 30L,Specialty Pharmacy,1193.26,jyoti.kumer.225@synth-blackout.example
+FIN-00239,ACCT-2701068,38,302017,Jaipur,< 3L,Organic Grocery,365.84,
+FIN-00240,ACCT-2702284,71,302035,Jaipur,10L - 18L,Organic Grocery,93731.87,
+FIN-00241,ACCT-2701565,61,560117,Bengaluru,6L - 10L,Home Essentials,33805.82,
+FIN-00242,ACCT-2701695,33,682020,Kochi,6L - 10L,Electronics Hub,7733.42,aarush.ben.695@synth-blackout.example
+FIN-00243,ACCT-2702077,44,400050,Mumbai,3L - 6L,Wellness Clinic,4957.98,
+FIN-00244,ACCT-2701576,58,302037,Jaipur,30L - 50L,Diagnostic Lab,78057.99,
+FIN-00245,ACCT-2702162,42,600020,Chennai,6L - 10L,Home Essentials,517.96,
+FIN-00246,ACCT-2701203,30,682016,Kochi,6L - 10L,Artisan Coffee,2690.92,vrishti.sem.203@synth-blackout.example
+FIN-00247,ACCT-2702069,33,411018,Pune,10L - 18L,Artisan Coffee,3628.33,vrinda.peri.1069@synth-blackout.example
+FIN-00248,ACCT-2701169,52,500084,Hyderabad,10L - 18L,Electronics Hub,1037.39,
+FIN-00249,ACCT-2701260,31,400001,Mumbai,6L - 10L,Specialty Pharmacy,1395.53,
+FIN-00250,ACCT-2701830,30,411038,Pune,3L - 6L,Luxury Boutique,2570.39,theodore.chopra.830@synth-blackout.example
+FIN-00251,ACCT-2701386,20,682018,Kochi,18L - 30L,Fine Dining,1428.26,
+FIN-00252,ACCT-2702080,31,302004,Jaipur,3L - 6L,Artisan Coffee,627.97,
+FIN-00253,ACCT-2701244,67,500099,Hyderabad,30L - 50L,EV Charging,96005.28,
+FIN-00254,ACCT-2702278,28,682018,Kochi,10L - 18L,Electronics Hub,1448.3,faraj.bose.1278@synth-blackout.example
+FIN-00255,ACCT-2702017,22,500084,Hyderabad,10L - 18L,Luxury Boutique,3004.92,
+FIN-00256,ACCT-2702341,37,600042,Chennai,6L - 10L,Home Essentials,4411.92,
+FIN-00257,ACCT-2701959,28,400072,Mumbai,10L - 18L,Luxury Boutique,2805.96,isaac.taneja.959@synth-blackout.example
+FIN-00258,ACCT-2701864,22,682001,Kochi,< 3L,Wellness Clinic,2649.68,samuel.hans.864@synth-blackout.example
+FIN-00259,ACCT-2701113,29,600042,Chennai,3L - 6L,Quick Service,1931.52,manbir.bahl.113@synth-blackout.example
+FIN-00260,ACCT-2702168,34,400050,Mumbai,6L - 10L,Wellness Clinic,3329.93,lipika.kurian.1168@synth-blackout.example
+FIN-00261,ACCT-2702316,52,400053,Mumbai,6L - 10L,Artisan Coffee,2845.87,
+FIN-00262,ACCT-2701950,35,400001,Mumbai,18L - 30L,Diagnostic Lab,572.58,
+FIN-00263,ACCT-2701866,61,560114,Bengaluru,6L - 10L,Quick Service,31425.77,chatura.iyer.866@synth-blackout.example
+FIN-00264,ACCT-2701693,49,110016,Delhi,6L - 10L,Quick Service,3905.07,aditya.bumb.693@synth-blackout.example
+FIN-00265,ACCT-2701374,43,600042,Chennai,3L - 6L,Wellness Clinic,316.41,
+FIN-00266,ACCT-2701024,30,682001,Kochi,3L - 6L,Organic Grocery,1810.33,
+FIN-00267,ACCT-2701816,40,682001,Kochi,6L - 10L,Electronics Hub,1591.67,barkha.dubey.816@synth-blackout.example
+FIN-00268,ACCT-2701701,20,500016,Hyderabad,3L - 6L,Specialty Pharmacy,1313.23,
+FIN-00269,ACCT-2701011,36,110001,Delhi,3L - 6L,Fine Dining,963.24,naksh.nazareth.11@synth-blackout.example
+FIN-00270,ACCT-2701354,21,302035,Jaipur,< 3L,Metro Transit,59256.94,wahab.memon.354@synth-blackout.example
+FIN-00271,ACCT-2702138,23,400053,Mumbai,6L - 10L,Home Essentials,1136.99,
+FIN-00272,ACCT-2701206,32,600017,Chennai,< 3L,Quick Service,452.37,
+FIN-00273,ACCT-2701057,29,500034,Hyderabad,10L - 18L,Wellness Clinic,1194.16,
+FIN-00274,ACCT-2701563,67,600127,Chennai,< 3L,EV Charging,44543.41,
+FIN-00275,ACCT-2701221,22,110016,Delhi,6L - 10L,Home Essentials,1435.34,
+FIN-00276,ACCT-2701451,35,500081,Hyderabad,3L - 6L,Luxury Boutique,2278.52,
+FIN-00277,ACCT-2701923,37,302004,Jaipur,6L - 10L,Specialty Pharmacy,4430.11,
+FIN-00278,ACCT-2701939,26,682020,Kochi,3L - 6L,Wellness Clinic,2774.75,krishna.jain.939@synth-blackout.example
+FIN-00279,ACCT-2701261,44,560078,Bengaluru,18L - 30L,Organic Grocery,3412.66,wridesh.bose.261@synth-blackout.example
+FIN-00280,ACCT-2701347,41,682016,Kochi,10L - 18L,Luxury Boutique,1042.67,
+FIN-00281,ACCT-2702379,43,411014,Pune,10L - 18L,Fine Dining,5054.7,
+FIN-00282,ACCT-2701180,21,400076,Mumbai,3L - 6L,Specialty Pharmacy,5262.63,leela.cheema.180@synth-blackout.example
+FIN-00283,ACCT-2701430,36,110048,Delhi,< 3L,Quick Service,2315.29,yatan.sandal.430@synth-blackout.example
+FIN-00284,ACCT-2701215,64,400105,Mumbai,30L - 50L,Metro Transit,35337.73,
+FIN-00285,ACCT-2702082,39,600001,Chennai,3L - 6L,Luxury Boutique,3961.3,
+FIN-00286,ACCT-2701355,35,682016,Kochi,6L - 10L,Artisan Coffee,2609.43,gunbir.dugar.355@synth-blackout.example
+FIN-00287,ACCT-2702152,26,682020,Kochi,10L - 18L,Wellness Clinic,1837.45,
+FIN-00288,ACCT-2701528,35,500084,Hyderabad,3L - 6L,Quick Service,1285.39,
+FIN-00289,ACCT-2702165,41,500032,Hyderabad,10L - 18L,Quick Service,572.13,
+FIN-00290,ACCT-2701740,41,302001,Jaipur,6L - 10L,Organic Grocery,1927.69,
+FIN-00291,ACCT-2701161,32,500081,Hyderabad,10L - 18L,Quick Service,388.95,vedika.gala.161@synth-blackout.example
+FIN-00292,ACCT-2702328,41,400053,Mumbai,10L - 18L,Electronics Hub,1109.46,
+FIN-00293,ACCT-2702052,30,110048,Delhi,3L - 6L,Artisan Coffee,2636.02,
+FIN-00294,ACCT-2701302,58,500095,Hyderabad,3L - 6L,Fine Dining,68669.46,
+FIN-00295,ACCT-2701807,26,110016,Delhi,6L - 10L,Specialty Pharmacy,3406.36,
+FIN-00296,ACCT-2701404,37,411038,Pune,10L - 18L,Specialty Pharmacy,4328.04,
+FIN-00297,ACCT-2702249,27,411001,Pune,10L - 18L,Quick Service,1057.99,
+FIN-00298,ACCT-2702275,21,110001,Delhi,3L - 6L,Artisan Coffee,2079.89,raghav.dubey.1275@synth-blackout.example
+FIN-00299,ACCT-2701487,30,600096,Chennai,< 3L,Artisan Coffee,1591.95,
+FIN-00300,ACCT-2701627,35,411018,Pune,18L - 30L,Home Essentials,6170.59,
+FIN-00301,ACCT-2701542,26,110001,Delhi,6L - 10L,Wellness Clinic,5377.39,
+FIN-00302,ACCT-2701833,33,500084,Hyderabad,10L - 18L,Diagnostic Lab,772.54,devansh.sarin.833@synth-blackout.example
+FIN-00303,ACCT-2702265,31,110001,Delhi,< 3L,Artisan Coffee,1937.13,
+FIN-00304,ACCT-2701069,19,400105,Mumbai,50L+,Flight Booking,43884.67,
+FIN-00305,ACCT-2702194,47,682018,Kochi,10L - 18L,Artisan Coffee,734.66,osha.ramanathan.1194@synth-blackout.example
+FIN-00306,ACCT-2701078,58,302037,Jaipur,10L - 18L,Diagnostic Lab,40677.0,
+FIN-00307,ACCT-2701229,20,682018,Kochi,< 3L,Luxury Boutique,249.34,faqid.sahota.229@synth-blackout.example
+FIN-00308,ACCT-2702212,43,560078,Bengaluru,3L - 6L,Diagnostic Lab,702.79,
+FIN-00309,ACCT-2701997,42,600001,Chennai,< 3L,Wellness Clinic,600.39,
+FIN-00310,ACCT-2701625,42,302020,Jaipur,18L - 30L,Specialty Pharmacy,4000.91,
+FIN-00311,ACCT-2701192,30,560001,Bengaluru,6L - 10L,Home Essentials,2038.02,
+FIN-00312,ACCT-2701307,36,500034,Hyderabad,3L - 6L,Diagnostic Lab,2590.04,
+FIN-00313,ACCT-2701150,22,500001,Hyderabad,10L - 18L,Artisan Coffee,874.4,
+FIN-00314,ACCT-2701163,46,600020,Chennai,3L - 6L,Luxury Boutique,9729.22,
+FIN-00315,ACCT-2701933,31,560066,Bengaluru,3L - 6L,Home Essentials,5806.16,
+FIN-00316,ACCT-2702215,21,600017,Chennai,18L - 30L,Specialty Pharmacy,1159.37,
+FIN-00317,ACCT-2701216,36,560001,Bengaluru,3L - 6L,Diagnostic Lab,1491.48,
+FIN-00318,ACCT-2702120,37,400072,Mumbai,3L - 6L,Fine Dining,302.56,dev.mittal.1120@synth-blackout.example
+FIN-00319,ACCT-2701313,29,682001,Kochi,10L - 18L,Wellness Clinic,2316.77,
+FIN-00320,ACCT-2701823,32,400050,Mumbai,3L - 6L,Quick Service,523.54,
+FIN-00321,ACCT-2701998,31,500034,Hyderabad,6L - 10L,Electronics Hub,1272.28,
+FIN-00322,ACCT-2701255,35,500001,Hyderabad,6L - 10L,Luxury Boutique,1546.94,
+FIN-00323,ACCT-2701467,44,400093,Mumbai,10L - 18L,Diagnostic Lab,593.58,aadi.murty.467@synth-blackout.example
+FIN-00324,ACCT-2702183,20,600017,Chennai,3L - 6L,Luxury Boutique,1661.1,jagrati.pillay.1183@synth-blackout.example
+FIN-00325,ACCT-2701597,22,682016,Kochi,3L - 6L,Specialty Pharmacy,1244.72,
+FIN-00326,ACCT-2701341,23,682018,Kochi,3L - 6L,Specialty Pharmacy,3416.42,advik.rege.341@synth-blackout.example
+FIN-00327,ACCT-2701331,43,302015,Jaipur,18L - 30L,Artisan Coffee,1149.79,
+FIN-00328,ACCT-2701879,23,600020,Chennai,10L - 18L,Fine Dining,3377.05,
+FIN-00329,ACCT-2701362,36,600017,Chennai,10L - 18L,Diagnostic Lab,2212.28,
+FIN-00330,ACCT-2701383,64,411097,Pune,50L+,Diagnostic Lab,67605.6,
+FIN-00331,ACCT-2701405,41,682001,Kochi,3L - 6L,Wellness Clinic,1155.53,
+FIN-00332,ACCT-2701880,71,411091,Pune,6L - 10L,Artisan Coffee,34188.38,
+FIN-00333,ACCT-2701211,20,400053,Mumbai,6L - 10L,Diagnostic Lab,2382.58,caleb.dhaliwal.211@synth-blackout.example
+FIN-00334,ACCT-2701889,20,400001,Mumbai,< 3L,Specialty Pharmacy,3564.26,
+FIN-00335,ACCT-2702217,19,500095,Hyderabad,30L - 50L,Wellness Clinic,73804.3,
+FIN-00336,ACCT-2701859,37,411045,Pune,3L - 6L,Home Essentials,1633.6,
+FIN-00337,ACCT-2701839,37,302015,Jaipur,3L - 6L,Home Essentials,1153.89,
+FIN-00338,ACCT-2702269,34,682020,Kochi,10L - 18L,Quick Service,2634.9,
+FIN-00339,ACCT-2701346,51,302020,Jaipur,6L - 10L,Organic Grocery,2387.99,
+FIN-00340,ACCT-2701837,22,411057,Pune,3L - 6L,Artisan Coffee,697.53,
+FIN-00341,ACCT-2701787,23,400076,Mumbai,< 3L,Home Essentials,339.97,gabriel.krishnan.787@synth-blackout.example
+FIN-00342,ACCT-2701505,40,682016,Kochi,10L - 18L,Luxury Boutique,4205.38,
+FIN-00343,ACCT-2701482,20,600020,Chennai,< 3L,Organic Grocery,1678.49,
+FIN-00344,ACCT-2701766,21,110098,Delhi,< 3L,Luxury Boutique,47880.83,
+FIN-00345,ACCT-2701832,20,411014,Pune,3L - 6L,Home Essentials,1611.38,
+FIN-00346,ACCT-2702049,71,302037,Jaipur,6L - 10L,Flight Booking,87122.8,
+FIN-00347,ACCT-2702008,34,600042,Chennai,18L - 30L,Specialty Pharmacy,1093.48,pooja.walla.1008@synth-blackout.example
+FIN-00348,ACCT-2701932,45,600096,Chennai,3L - 6L,Artisan Coffee,2800.64,
+FIN-00349,ACCT-2702334,22,411038,Pune,6L - 10L,Artisan Coffee,2148.62,
+FIN-00350,ACCT-2701419,35,110019,Delhi,3L - 6L,Electronics Hub,797.65,baljiwan.bedi.419@synth-blackout.example
+FIN-00351,ACCT-2702338,23,411057,Pune,6L - 10L,Specialty Pharmacy,1415.72,jagat.mital.1338@synth-blackout.example
+FIN-00352,ACCT-2702372,27,682030,Kochi,6L - 10L,Artisan Coffee,1090.11,upkaar.gade.1372@synth-blackout.example
+FIN-00353,ACCT-2701793,36,682030,Kochi,6L - 10L,Electronics Hub,2067.81,aradhana.mital.793@synth-blackout.example
+FIN-00354,ACCT-2702184,71,411091,Pune,30L - 50L,Wellness Clinic,65910.88,
+FIN-00355,ACCT-2702296,27,110025,Delhi,18L - 30L,Organic Grocery,2094.41,
+FIN-00356,ACCT-2701821,37,560103,Bengaluru,10L - 18L,Artisan Coffee,570.46,sarthak.lata.821@synth-blackout.example
+FIN-00357,ACCT-2701925,37,411045,Pune,6L - 10L,Wellness Clinic,3377.63,jack.bajwa.925@synth-blackout.example
+FIN-00358,ACCT-2701160,54,110019,Delhi,10L - 18L,Home Essentials,2655.49,yachana.ahuja.160@synth-blackout.example
+FIN-00359,ACCT-2701064,61,560111,Bengaluru,6L - 10L,Fine Dining,67634.64,
+FIN-00360,ACCT-2701384,29,400050,Mumbai,3L - 6L,Specialty Pharmacy,1253.05,
+FIN-00361,ACCT-2701855,61,500098,Hyderabad,10L - 18L,Quick Service,46703.62,balveer.subramaniam.855@synth-blackout.example
+FIN-00362,ACCT-2702177,39,500081,Hyderabad,3L - 6L,Home Essentials,2871.1,
+FIN-00363,ACCT-2701884,26,110019,Delhi,< 3L,Artisan Coffee,4915.35,
+FIN-00364,ACCT-2701425,46,411057,Pune,< 3L,Organic Grocery,4453.55,
+FIN-00365,ACCT-2701911,35,560103,Bengaluru,6L - 10L,Diagnostic Lab,7595.13,
+FIN-00366,ACCT-2702234,27,400053,Mumbai,3L - 6L,Organic Grocery,1826.63,ekaraj.reddy.1234@synth-blackout.example
+FIN-00367,ACCT-2701380,21,600127,Chennai,30L - 50L,Luxury Boutique,67908.58,balvan.gole.380@synth-blackout.example
+FIN-00368,ACCT-2701058,26,600020,Chennai,3L - 6L,Electronics Hub,2328.66,
+FIN-00369,ACCT-2701288,30,600096,Chennai,< 3L,Artisan Coffee,487.83,jack.kar.288@synth-blackout.example
+FIN-00370,ACCT-2701329,19,302037,Jaipur,18L - 30L,Artisan Coffee,90306.03,
+FIN-00371,ACCT-2701617,20,600017,Chennai,3L - 6L,Organic Grocery,6442.63,
+FIN-00372,ACCT-2701141,33,682018,Kochi,6L - 10L,Quick Service,2001.77,
+FIN-00373,ACCT-2702229,34,110025,Delhi,6L - 10L,Electronics Hub,3263.87,
+FIN-00374,ACCT-2701517,19,302035,Jaipur,18L - 30L,Flight Booking,83271.81,
+FIN-00375,ACCT-2701055,31,500084,Hyderabad,10L - 18L,Organic Grocery,3398.74,ucchal.dewan.55@synth-blackout.example
+FIN-00376,ACCT-2702175,40,302015,Jaipur,6L - 10L,Luxury Boutique,2734.43,
+FIN-00377,ACCT-2701594,25,110025,Delhi,6L - 10L,Home Essentials,3984.75,falan.bumb.594@synth-blackout.example
+FIN-00378,ACCT-2701324,51,110019,Delhi,3L - 6L,Artisan Coffee,1978.2,
+FIN-00379,ACCT-2701173,40,411045,Pune,3L - 6L,Specialty Pharmacy,1864.92,
+FIN-00380,ACCT-2702007,36,500081,Hyderabad,3L - 6L,Diagnostic Lab,599.41,
+FIN-00381,ACCT-2701929,24,500016,Hyderabad,3L - 6L,Fine Dining,867.23,forum.kaul.929@synth-blackout.example
+FIN-00382,ACCT-2701545,29,302001,Jaipur,6L - 10L,Specialty Pharmacy,1074.7,
+FIN-00383,ACCT-2701955,74,600129,Chennai,< 3L,Fine Dining,56722.58,tanveer.barman.955@synth-blackout.example
+FIN-00384,ACCT-2701652,29,682016,Kochi,3L - 6L,Fine Dining,1617.34,qabil.bera.652@synth-blackout.example
+FIN-00385,ACCT-2701089,40,500084,Hyderabad,10L - 18L,Electronics Hub,2514.83,
+FIN-00386,ACCT-2701035,39,682030,Kochi,10L - 18L,Quick Service,1185.18,
+FIN-00387,ACCT-2701829,30,400093,Mumbai,3L - 6L,Diagnostic Lab,2979.16,nisha.kant.829@synth-blackout.example
+FIN-00388,ACCT-2702230,61,400109,Mumbai,3L - 6L,Luxury Boutique,45472.48,
+FIN-00389,ACCT-2702029,22,560037,Bengaluru,10L - 18L,Artisan Coffee,391.57,varsha.vasa.1029@synth-blackout.example
+FIN-00390,ACCT-2702100,33,500032,Hyderabad,3L - 6L,Organic Grocery,1895.29,
+FIN-00391,ACCT-2702010,37,302017,Jaipur,3L - 6L,Electronics Hub,3005.03,
+FIN-00392,ACCT-2702291,51,500016,Hyderabad,6L - 10L,Quick Service,1891.16,
+FIN-00393,ACCT-2701299,31,500016,Hyderabad,6L - 10L,Home Essentials,866.14,
+FIN-00394,ACCT-2702245,33,411018,Pune,< 3L,Home Essentials,5909.78,
+FIN-00395,ACCT-2701719,48,500081,Hyderabad,10L - 18L,Specialty Pharmacy,1276.39,
+FIN-00396,ACCT-2701968,20,560078,Bengaluru,6L - 10L,Fine Dining,7350.31,wridesh.halder.968@synth-blackout.example
+FIN-00397,ACCT-2701732,21,682044,Kochi,50L+,Luxury Boutique,16731.48,
+FIN-00398,ACCT-2701499,31,411014,Pune,3L - 6L,Diagnostic Lab,432.66,
+FIN-00399,ACCT-2702268,32,302020,Jaipur,6L - 10L,Quick Service,3493.77,dayita.balakrishnan.1268@synth-blackout.example
+FIN-00400,ACCT-2701677,54,411001,Pune,6L - 10L,Fine Dining,2251.82,
+FIN-00401,ACCT-2701580,34,600017,Chennai,6L - 10L,Wellness Clinic,7425.53,
+FIN-00402,ACCT-2701900,71,500098,Hyderabad,18L - 30L,Fine Dining,80432.36,
+FIN-00403,ACCT-2701898,40,682020,Kochi,6L - 10L,Electronics Hub,2026.93,chandran.ray.898@synth-blackout.example
+FIN-00404,ACCT-2701647,35,560066,Bengaluru,6L - 10L,Specialty Pharmacy,4191.88,ekani.sabharwal.647@synth-blackout.example
+FIN-00405,ACCT-2701555,20,600017,Chennai,< 3L,Organic Grocery,1161.28,chaitanya.bandi.555@synth-blackout.example
+FIN-00406,ACCT-2702127,64,560119,Bengaluru,6L - 10L,Electronics Hub,26772.02,
+FIN-00407,ACCT-2701799,45,600017,Chennai,3L - 6L,Diagnostic Lab,1629.67,idika.bandi.799@synth-blackout.example
+FIN-00408,ACCT-2701738,29,110001,Delhi,< 3L,Quick Service,1384.33,
+FIN-00409,ACCT-2702167,61,400112,Mumbai,10L - 18L,Flight Booking,90837.38,manbir.borde.1167@synth-blackout.example
+FIN-00410,ACCT-2701086,42,500084,Hyderabad,6L - 10L,Luxury Boutique,982.08,
+FIN-00411,ACCT-2701975,34,411014,Pune,3L - 6L,Artisan Coffee,1464.27,
+FIN-00412,ACCT-2701042,45,302001,Jaipur,10L - 18L,Organic Grocery,2439.18,aryan.srivastava.42@synth-blackout.example
+FIN-00413,ACCT-2701338,71,682042,Kochi,18L - 30L,Home Essentials,85117.71,
+FIN-00414,ACCT-2702199,71,500096,Hyderabad,50L+,Artisan Coffee,34970.69,
+FIN-00415,ACCT-2701943,21,500095,Hyderabad,30L - 50L,Specialty Pharmacy,35561.64,
+FIN-00416,ACCT-2701159,37,500034,Hyderabad,3L - 6L,Electronics Hub,798.48,
+FIN-00417,ACCT-2702329,22,600017,Chennai,3L - 6L,Artisan Coffee,677.89,ishaan.vasa.1329@synth-blackout.example
+FIN-00418,ACCT-2701668,44,110001,Delhi,6L - 10L,Artisan Coffee,1565.13,
+FIN-00419,ACCT-2701357,64,560114,Bengaluru,30L - 50L,Wellness Clinic,41868.88,yutika.chaudhary.357@synth-blackout.example
+FIN-00420,ACCT-2701171,67,110098,Delhi,30L - 50L,Organic Grocery,59439.31,
+FIN-00421,ACCT-2701926,61,400109,Mumbai,50L+,Organic Grocery,38776.03,oliver.shanker.926@synth-blackout.example
+FIN-00422,ACCT-2702090,32,560078,Bengaluru,6L - 10L,Fine Dining,853.06,upasna.sibal.1090@synth-blackout.example
+FIN-00423,ACCT-2701574,48,302004,Jaipur,10L - 18L,Luxury Boutique,503.69,
+FIN-00424,ACCT-2701294,31,560078,Bengaluru,3L - 6L,Electronics Hub,2756.77,
+FIN-00425,ACCT-2701794,28,411038,Pune,10L - 18L,Specialty Pharmacy,2609.13,
+FIN-00426,ACCT-2701769,20,682020,Kochi,6L - 10L,Quick Service,1712.53,gavin.butala.769@synth-blackout.example
+FIN-00427,ACCT-2701861,39,682001,Kochi,3L - 6L,Diagnostic Lab,2202.12,
+FIN-00428,ACCT-2702360,31,302020,Jaipur,10L - 18L,Electronics Hub,2889.59,
+FIN-00429,ACCT-2702224,21,682044,Kochi,6L - 10L,Wellness Clinic,17849.61,
+FIN-00430,ACCT-2701848,64,600130,Chennai,10L - 18L,Home Essentials,96822.87,
+FIN-00431,ACCT-2701531,67,110099,Delhi,18L - 30L,Specialty Pharmacy,16840.51,wyatt.rajagopal.531@synth-blackout.example
+FIN-00432,ACCT-2701207,41,110048,Delhi,6L - 10L,Quick Service,610.09,
+FIN-00433,ACCT-2702045,48,500032,Hyderabad,18L - 30L,Artisan Coffee,1510.26,
+FIN-00434,ACCT-2701468,67,600129,Chennai,18L - 30L,Artisan Coffee,53829.25,
+FIN-00435,ACCT-2702216,28,560034,Bengaluru,3L - 6L,Fine Dining,785.24,
+FIN-00436,ACCT-2702042,35,411038,Pune,6L - 10L,Specialty Pharmacy,2410.83,nihal.mannan.1042@synth-blackout.example
+FIN-00437,ACCT-2701637,36,500032,Hyderabad,6L - 10L,Luxury Boutique,2093.2,jatin.mannan.637@synth-blackout.example
+FIN-00438,ACCT-2702033,21,600129,Chennai,18L - 30L,Electronics Hub,33228.82,
+FIN-00439,ACCT-2702001,58,400109,Mumbai,18L - 30L,Electronics Hub,46638.27,ishwar.char.1001@synth-blackout.example
+FIN-00440,ACCT-2701755,67,411094,Pune,30L - 50L,Metro Transit,51332.99,
+FIN-00441,ACCT-2701033,24,500084,Hyderabad,10L - 18L,Fine Dining,4916.9,
+FIN-00442,ACCT-2702266,28,500001,Hyderabad,6L - 10L,Artisan Coffee,3700.7,wahab.lall.1266@synth-blackout.example
+FIN-00443,ACCT-2701815,30,682030,Kochi,< 3L,Luxury Boutique,1090.5,saanvi.chacko.815@synth-blackout.example
+FIN-00444,ACCT-2701426,34,400093,Mumbai,6L - 10L,Electronics Hub,2115.82,yahvi.dara.426@synth-blackout.example
+FIN-00445,ACCT-2701985,50,110019,Delhi,10L - 18L,Diagnostic Lab,1339.43,udant.gala.985@synth-blackout.example
+FIN-00446,ACCT-2701087,64,560119,Bengaluru,18L - 30L,Cloud SaaS,94397.67,gaurika.hans.87@synth-blackout.example
+FIN-00447,ACCT-2701785,43,560001,Bengaluru,6L - 10L,Electronics Hub,549.3,
+FIN-00448,ACCT-2702028,28,682030,Kochi,10L - 18L,Wellness Clinic,1872.82,rishi.narasimhan.1028@synth-blackout.example
+FIN-00449,ACCT-2701568,34,302004,Jaipur,10L - 18L,Quick Service,1065.48,
+FIN-00450,ACCT-2701454,64,411094,Pune,6L - 10L,Electronics Hub,59795.34,
+FIN-00451,ACCT-2701477,43,302015,Jaipur,3L - 6L,Quick Service,1345.8,
+FIN-00452,ACCT-2702019,30,411014,Pune,10L - 18L,Diagnostic Lab,2782.38,oni.samra.1019@synth-blackout.example
+FIN-00453,ACCT-2701030,39,600113,Chennai,6L - 10L,Home Essentials,4882.65,
+FIN-00454,ACCT-2701140,74,500095,Hyderabad,18L - 30L,Wellness Clinic,31811.98,faqid.vora.140@synth-blackout.example
+FIN-00455,ACCT-2702255,34,600096,Chennai,6L - 10L,Wellness Clinic,2862.4,
+FIN-00456,ACCT-2702326,34,400093,Mumbai,6L - 10L,Electronics Hub,2250.02,
+FIN-00457,ACCT-2701903,20,302020,Jaipur,6L - 10L,Wellness Clinic,4167.16,
+FIN-00458,ACCT-2701666,67,500096,Hyderabad,10L - 18L,Flight Booking,76586.43,
+FIN-00459,ACCT-2701896,33,600001,Chennai,10L - 18L,Quick Service,2612.6,azad.kalita.896@synth-blackout.example
+FIN-00460,ACCT-2701201,40,560001,Bengaluru,6L - 10L,Fine Dining,3884.92,
+FIN-00461,ACCT-2701619,34,600001,Chennai,< 3L,Home Essentials,728.04,
+FIN-00462,ACCT-2702105,29,302017,Jaipur,18L - 30L,Luxury Boutique,912.21,jackson.dutt.1105@synth-blackout.example
+FIN-00463,ACCT-2701551,22,110016,Delhi,3L - 6L,Home Essentials,5097.13,oeshi.balay.551@synth-blackout.example
+FIN-00464,ACCT-2701254,24,400072,Mumbai,18L - 30L,Artisan Coffee,1987.83,gautami.dass.254@synth-blackout.example
+FIN-00465,ACCT-2701788,64,560119,Bengaluru,< 3L,Home Essentials,62023.86,chasmum.chokshi.788@synth-blackout.example
+FIN-00466,ACCT-2701589,38,500084,Hyderabad,< 3L,Fine Dining,2327.2,
+FIN-00467,ACCT-2701592,24,400050,Mumbai,3L - 6L,Electronics Hub,878.37,
+FIN-00468,ACCT-2702287,19,411097,Pune,50L+,Diagnostic Lab,35165.23,yatin.purohit.1287@synth-blackout.example
+FIN-00469,ACCT-2702340,29,560103,Bengaluru,6L - 10L,Artisan Coffee,1204.87,
+FIN-00470,ACCT-2702130,38,600017,Chennai,10L - 18L,Home Essentials,4440.98,falguni.vala.1130@synth-blackout.example
+FIN-00471,ACCT-2702309,26,682001,Kochi,6L - 10L,Fine Dining,3648.3,
+FIN-00472,ACCT-2702169,24,302004,Jaipur,< 3L,Wellness Clinic,3368.16,
+FIN-00473,ACCT-2701593,48,400076,Mumbai,6L - 10L,Diagnostic Lab,1970.67,
+FIN-00474,ACCT-2701774,67,411092,Pune,10L - 18L,Electronics Hub,96816.58,nitesh.vaidya.774@synth-blackout.example
+FIN-00475,ACCT-2701128,31,400072,Mumbai,18L - 30L,Wellness Clinic,836.15,
+FIN-00476,ACCT-2701456,21,560066,Bengaluru,3L - 6L,Wellness Clinic,961.87,chameli.chhabra.456@synth-blackout.example
+FIN-00477,ACCT-2702210,74,682042,Kochi,10L - 18L,Organic Grocery,97110.32,
+FIN-00478,ACCT-2701327,41,600001,Chennai,6L - 10L,Artisan Coffee,681.28,
+FIN-00479,ACCT-2702302,31,302004,Jaipur,6L - 10L,Organic Grocery,885.61,avni.dixit.1302@synth-blackout.example
+FIN-00480,ACCT-2701606,21,110094,Delhi,10L - 18L,Wellness Clinic,68280.28,arunima.vyas.606@synth-blackout.example
+FIN-00481,ACCT-2701657,21,400112,Mumbai,50L+,Home Essentials,29069.85,
+FIN-00482,ACCT-2702034,28,302015,Jaipur,6L - 10L,Diagnostic Lab,4351.45,
+FIN-00483,ACCT-2701556,45,500084,Hyderabad,6L - 10L,Organic Grocery,571.9,priya.sandhu.556@synth-blackout.example
+FIN-00484,ACCT-2701275,25,400093,Mumbai,< 3L,Home Essentials,4554.83,ekiya.sachdev.275@synth-blackout.example
+FIN-00485,ACCT-2701583,74,302039,Jaipur,18L - 30L,Specialty Pharmacy,40020.49,
+FIN-00486,ACCT-2701601,38,302020,Jaipur,6L - 10L,Quick Service,2148.98,
+FIN-00487,ACCT-2702288,36,110025,Delhi,10L - 18L,Diagnostic Lab,949.89,ansh.badami.1288@synth-blackout.example
+FIN-00488,ACCT-2702161,20,600096,Chennai,< 3L,Diagnostic Lab,3644.72,avni.deo.1161@synth-blackout.example
+FIN-00489,ACCT-2702113,61,302035,Jaipur,3L - 6L,Organic Grocery,80486.46,
+FIN-00490,ACCT-2701558,71,500096,Hyderabad,10L - 18L,Diagnostic Lab,24129.19,vihaan.saini.558@synth-blackout.example
+FIN-00491,ACCT-2702179,39,400093,Mumbai,< 3L,Luxury Boutique,2402.01,
+FIN-00492,ACCT-2701895,61,302037,Jaipur,3L - 6L,Flight Booking,74108.08,manthan.sura.895@synth-blackout.example
+FIN-00493,ACCT-2702292,57,600017,Chennai,6L - 10L,Fine Dining,2882.22,girik.sarna.1292@synth-blackout.example
+FIN-00494,ACCT-2701578,64,600127,Chennai,50L+,Specialty Pharmacy,80173.61,owen.mitra.578@synth-blackout.example
+FIN-00495,ACCT-2702032,37,302020,Jaipur,3L - 6L,Luxury Boutique,916.03,
+FIN-00496,ACCT-2701066,53,110019,Delhi,3L - 6L,Diagnostic Lab,12973.18,alexander.shukla.66@synth-blackout.example
+FIN-00497,ACCT-2701887,36,500084,Hyderabad,6L - 10L,Home Essentials,2909.23,
+FIN-00498,ACCT-2701312,37,682016,Kochi,6L - 10L,Electronics Hub,3523.1,
+FIN-00499,ACCT-2701177,21,411018,Pune,< 3L,Wellness Clinic,2339.6,wriddhish.bhagat.177@synth-blackout.example
+FIN-00500,ACCT-2701961,27,302004,Jaipur,6L - 10L,Electronics Hub,929.57,chameli.chand.961@synth-blackout.example
+FIN-00501,ACCT-2701655,40,500034,Hyderabad,6L - 10L,Quick Service,1916.78,
+FIN-00502,ACCT-2701267,32,400001,Mumbai,3L - 6L,Specialty Pharmacy,1242.58,zarna.babu.267@synth-blackout.example
+FIN-00503,ACCT-2702252,27,400001,Mumbai,3L - 6L,Artisan Coffee,1116.4,
+FIN-00504,ACCT-2701392,32,400053,Mumbai,6L - 10L,Organic Grocery,1155.92,
+FIN-00505,ACCT-2701075,29,560103,Bengaluru,10L - 18L,Organic Grocery,5747.89,
+FIN-00506,ACCT-2701983,34,110001,Delhi,3L - 6L,Electronics Hub,524.49,
+FIN-00507,ACCT-2702226,64,302039,Jaipur,10L - 18L,Organic Grocery,27157.13,indrajit.sharaf.1226@synth-blackout.example
+FIN-00508,ACCT-2702346,28,500081,Hyderabad,3L - 6L,Wellness Clinic,1510.3,
+FIN-00509,ACCT-2701059,67,600129,Chennai,30L - 50L,Artisan Coffee,67652.18,
+FIN-00510,ACCT-2702142,47,302017,Jaipur,6L - 10L,Organic Grocery,523.88,
+FIN-00511,ACCT-2701812,26,600001,Chennai,10L - 18L,Fine Dining,2278.72,
+FIN-00512,ACCT-2701056,20,302020,Jaipur,6L - 10L,Fine Dining,4493.68,
+FIN-00513,ACCT-2702103,26,302015,Jaipur,10L - 18L,Electronics Hub,2959.73,sanya.prabhakar.1103@synth-blackout.example
+FIN-00514,ACCT-2701486,36,560037,Bengaluru,6L - 10L,Specialty Pharmacy,4449.81,
+FIN-00515,ACCT-2701334,32,560001,Bengaluru,6L - 10L,Quick Service,542.33,
+FIN-00516,ACCT-2701370,36,600042,Chennai,6L - 10L,Organic Grocery,2478.95,
+FIN-00517,ACCT-2701778,25,400050,Mumbai,3L - 6L,Fine Dining,1525.68,
+FIN-00518,ACCT-2701632,33,560066,Bengaluru,6L - 10L,Electronics Hub,1813.6,
+FIN-00519,ACCT-2701245,25,600001,Chennai,6L - 10L,Diagnostic Lab,992.16,
+FIN-00520,ACCT-2702170,21,411092,Pune,30L - 50L,Luxury Boutique,93420.7,bhavna.sheth.1170@synth-blackout.example
+FIN-00521,ACCT-2701654,58,302037,Jaipur,10L - 18L,Streaming Media,61290.33,michael.sanghvi.654@synth-blackout.example
+FIN-00522,ACCT-2702188,19,500095,Hyderabad,6L - 10L,Luxury Boutique,70482.09,
+FIN-00523,ACCT-2701266,42,411057,Pune,6L - 10L,Organic Grocery,2147.72,
+FIN-00524,ACCT-2702178,42,411045,Pune,6L - 10L,Specialty Pharmacy,1028.59,
+FIN-00525,ACCT-2702073,42,302017,Jaipur,10L - 18L,Artisan Coffee,169.79,
+FIN-00526,ACCT-2701009,29,560078,Bengaluru,6L - 10L,Quick Service,1840.38,aadhya.sandal.9@synth-blackout.example
+FIN-00527,ACCT-2701979,42,560001,Bengaluru,6L - 10L,Electronics Hub,3309.65,
+FIN-00528,ACCT-2701671,22,500016,Hyderabad,10L - 18L,Diagnostic Lab,2140.83,
+FIN-00529,ACCT-2701146,35,302004,Jaipur,6L - 10L,Electronics Hub,4937.09,
+FIN-00530,ACCT-2701958,32,400072,Mumbai,< 3L,Artisan Coffee,4029.29,
+FIN-00531,ACCT-2701824,45,302004,Jaipur,6L - 10L,Quick Service,3765.44,
+FIN-00532,ACCT-2701800,32,500034,Hyderabad,< 3L,Organic Grocery,1432.78,chaitaly.upadhyay.800@synth-blackout.example
+FIN-00533,ACCT-2701493,20,110016,Delhi,10L - 18L,Artisan Coffee,1192.09,
+FIN-00534,ACCT-2701754,67,560114,Bengaluru,10L - 18L,Specialty Pharmacy,12953.9,
+FIN-00535,ACCT-2701479,23,682001,Kochi,6L - 10L,Wellness Clinic,2322.88,
+FIN-00536,ACCT-2701910,47,600020,Chennai,6L - 10L,Diagnostic Lab,4659.79,vrishti.sehgal.910@synth-blackout.example
+FIN-00537,ACCT-2702304,37,500084,Hyderabad,10L - 18L,Wellness Clinic,1055.9,raghav.d’alia.1304@synth-blackout.example
+FIN-00538,ACCT-2701992,41,682030,Kochi,3L - 6L,Organic Grocery,1196.63,
+FIN-00539,ACCT-2701872,71,500095,Hyderabad,18L - 30L,Luxury Boutique,61474.39,upma.chaudhari.872@synth-blackout.example
+FIN-00540,ACCT-2702132,29,110075,Delhi,< 3L,Wellness Clinic,1493.19,
+FIN-00541,ACCT-2701790,19,600128,Chennai,30L - 50L,Electronics Hub,16503.84,
+FIN-00542,ACCT-2702104,40,682030,Kochi,3L - 6L,Luxury Boutique,841.04,
+FIN-00543,ACCT-2701684,20,411001,Pune,6L - 10L,Electronics Hub,691.28,
+FIN-00544,ACCT-2701297,33,560078,Bengaluru,10L - 18L,Artisan Coffee,1599.6,megha.johal.297@synth-blackout.example
+FIN-00545,ACCT-2702247,48,682020,Kochi,6L - 10L,Quick Service,2746.27,
+FIN-00546,ACCT-2702180,32,560066,Bengaluru,3L - 6L,Diagnostic Lab,1417.88,
+FIN-00547,ACCT-2701717,19,302039,Jaipur,10L - 18L,Quick Service,65508.93,yagnesh.narayan.717@synth-blackout.example
+FIN-00548,ACCT-2701676,36,500081,Hyderabad,3L - 6L,Specialty Pharmacy,1161.42,upadhriti.badami.676@synth-blackout.example
+FIN-00549,ACCT-2701640,37,500016,Hyderabad,10L - 18L,Luxury Boutique,4058.29,amaira.vaidya.640@synth-blackout.example
+FIN-00550,ACCT-2701690,25,110001,Delhi,3L - 6L,Electronics Hub,4461.73,
+FIN-00551,ACCT-2701683,46,302004,Jaipur,6L - 10L,Organic Grocery,583.82,
+FIN-00552,ACCT-2701798,52,400072,Mumbai,6L - 10L,Organic Grocery,764.43,
+FIN-00553,ACCT-2701170,40,411018,Pune,6L - 10L,Fine Dining,1291.08,rehaan.ravel.170@synth-blackout.example
+FIN-00554,ACCT-2701918,36,110048,Delhi,< 3L,Fine Dining,1338.8,
+FIN-00555,ACCT-2701070,61,302035,Jaipur,10L - 18L,Fine Dining,57166.82,
+FIN-00556,ACCT-2701582,28,302020,Jaipur,10L - 18L,Artisan Coffee,2153.57,mekhala.choudhury.582@synth-blackout.example
+FIN-00557,ACCT-2702333,58,500084,Hyderabad,6L - 10L,Wellness Clinic,3027.88,ekavir.palan.1333@synth-blackout.example
+FIN-00558,ACCT-2702115,35,400053,Mumbai,6L - 10L,Specialty Pharmacy,372.59,xiti.bora.1115@synth-blackout.example
+FIN-00559,ACCT-2701492,35,411057,Pune,3L - 6L,Quick Service,706.91,
+FIN-00560,ACCT-2701508,64,560111,Bengaluru,18L - 30L,Specialty Pharmacy,23907.41,rudra.merchant.508@synth-blackout.example
+FIN-00561,ACCT-2702330,38,560037,Bengaluru,6L - 10L,Specialty Pharmacy,1627.25,
+FIN-00562,ACCT-2701235,67,411091,Pune,6L - 10L,Cloud SaaS,30473.94,
+FIN-00563,ACCT-2701012,33,110019,Delhi,6L - 10L,Diagnostic Lab,1920.75,
+FIN-00564,ACCT-2701892,32,400053,Mumbai,10L - 18L,Organic Grocery,5291.09,hemangini.dayal.892@synth-blackout.example
+FIN-00565,ACCT-2701027,33,500034,Hyderabad,3L - 6L,Electronics Hub,3119.97,
+FIN-00566,ACCT-2702198,26,500034,Hyderabad,10L - 18L,Fine Dining,1852.45,
+FIN-00567,ACCT-2701214,20,500032,Hyderabad,10L - 18L,Quick Service,3846.59,
+FIN-00568,ACCT-2701257,67,600129,Chennai,6L - 10L,EV Charging,25466.38,
+FIN-00569,ACCT-2701306,30,411001,Pune,10L - 18L,Artisan Coffee,2509.08,sudiksha.padmanabhan.306@synth-blackout.example
+FIN-00570,ACCT-2701280,36,411057,Pune,18L - 30L,Home Essentials,299.51,
+FIN-00571,ACCT-2701179,26,560037,Bengaluru,3L - 6L,Home Essentials,3681.37,veda.suri.179@synth-blackout.example
+FIN-00572,ACCT-2701117,20,110016,Delhi,10L - 18L,Organic Grocery,5792.25,nachiket.kulkarni.117@synth-blackout.example
+FIN-00573,ACCT-2701894,33,110019,Delhi,18L - 30L,Diagnostic Lab,1677.8,
+FIN-00574,ACCT-2702027,46,560066,Bengaluru,10L - 18L,Home Essentials,1159.98,
+FIN-00575,ACCT-2701674,28,411014,Pune,6L - 10L,Home Essentials,1455.96,
+FIN-00576,ACCT-2701742,32,400076,Mumbai,3L - 6L,Wellness Clinic,2452.04,
+FIN-00577,ACCT-2701008,21,400107,Mumbai,10L - 18L,Luxury Boutique,70458.48,
+FIN-00578,ACCT-2701519,36,560034,Bengaluru,18L - 30L,Wellness Clinic,1493.88,mohini.devan.519@synth-blackout.example
+FIN-00579,ACCT-2701394,40,411018,Pune,6L - 10L,Artisan Coffee,530.17,
+FIN-00580,ACCT-2702243,36,411018,Pune,< 3L,Organic Grocery,1352.06,urmi.bhat.1243@synth-blackout.example
+FIN-00581,ACCT-2701190,29,500032,Hyderabad,6L - 10L,Fine Dining,1203.64,
+FIN-00582,ACCT-2701624,38,600042,Chennai,3L - 6L,Quick Service,1393.01,
+FIN-00583,ACCT-2701931,20,110048,Delhi,< 3L,Artisan Coffee,867.43,
+FIN-00584,ACCT-2701122,20,110075,Delhi,6L - 10L,Quick Service,3804.79,
+FIN-00585,ACCT-2702149,32,682016,Kochi,18L - 30L,Artisan Coffee,595.29,
+FIN-00586,ACCT-2702335,39,682030,Kochi,6L - 10L,Specialty Pharmacy,573.69,
+FIN-00587,ACCT-2701726,43,600113,Chennai,10L - 18L,Electronics Hub,1017.71,
+FIN-00588,ACCT-2701810,26,110048,Delhi,6L - 10L,Luxury Boutique,1253.76,
+FIN-00589,ACCT-2701761,51,411045,Pune,18L - 30L,Organic Grocery,1057.34,vrinda.kant.761@synth-blackout.example
+FIN-00590,ACCT-2701442,45,560066,Bengaluru,3L - 6L,Organic Grocery,994.18,azad.garde.442@synth-blackout.example
+FIN-00591,ACCT-2701722,35,400072,Mumbai,< 3L,Quick Service,901.8,ati.behl.722@synth-blackout.example
+FIN-00592,ACCT-2701945,67,600128,Chennai,10L - 18L,Artisan Coffee,53545.72,indira.wagle.945@synth-blackout.example
+FIN-00593,ACCT-2701914,42,110025,Delhi,6L - 10L,Home Essentials,3271.49,janya.lad.914@synth-blackout.example
+FIN-00594,ACCT-2702107,42,682020,Kochi,18L - 30L,Electronics Hub,474.91,
+FIN-00595,ACCT-2701465,46,400072,Mumbai,6L - 10L,Home Essentials,869.5,noah.bala.465@synth-blackout.example
+FIN-00596,ACCT-2701834,20,600001,Chennai,< 3L,Fine Dining,638.11,
+FIN-00597,ACCT-2702038,30,682020,Kochi,10L - 18L,Specialty Pharmacy,3849.08,
+FIN-00598,ACCT-2701152,27,110001,Delhi,10L - 18L,Home Essentials,761.27,xiti.sarkar.152@synth-blackout.example
+FIN-00599,ACCT-2701019,40,682030,Kochi,3L - 6L,Quick Service,3078.52,aarna.vohra.19@synth-blackout.example
+FIN-00600,ACCT-2701474,58,400105,Mumbai,18L - 30L,EV Charging,71541.33,daksh.kakar.474@synth-blackout.example
+FIN-00601,ACCT-2701511,71,302039,Jaipur,10L - 18L,Artisan Coffee,45900.9,zarna.prashad.511@synth-blackout.example
+FIN-00602,ACCT-2701648,19,600128,Chennai,3L - 6L,Home Essentials,43282.62,
+FIN-00603,ACCT-2701072,35,682001,Kochi,10L - 18L,Specialty Pharmacy,2419.26,fiyaz.sahni.72@synth-blackout.example
+FIN-00604,ACCT-2701475,38,500034,Hyderabad,< 3L,Luxury Boutique,2186.85,harrison.rajan.475@synth-blackout.example
+FIN-00605,ACCT-2701626,30,400050,Mumbai,3L - 6L,Home Essentials,1348.28,
+FIN-00606,ACCT-2701559,29,411014,Pune,10L - 18L,Electronics Hub,1593.96,
+FIN-00607,ACCT-2701326,20,302001,Jaipur,18L - 30L,Artisan Coffee,2805.41,
+FIN-00608,ACCT-2701183,28,110025,Delhi,6L - 10L,Electronics Hub,2841.18,
+FIN-00609,ACCT-2702040,20,400072,Mumbai,10L - 18L,Specialty Pharmacy,755.74,
+FIN-00610,ACCT-2702295,31,400053,Mumbai,3L - 6L,Fine Dining,1946.65,guneet.kata.1295@synth-blackout.example
+FIN-00611,ACCT-2701721,58,400105,Mumbai,50L+,EV Charging,88338.39,
+FIN-00612,ACCT-2701731,32,500084,Hyderabad,< 3L,Quick Service,1231.25,
+FIN-00613,ACCT-2702061,58,411097,Pune,6L - 10L,Artisan Coffee,77469.75,
+FIN-00614,ACCT-2701621,44,682016,Kochi,18L - 30L,Electronics Hub,3715.48,
+FIN-00615,ACCT-2701510,55,600113,Chennai,6L - 10L,Diagnostic Lab,498.2,
+FIN-00616,ACCT-2702202,30,400053,Mumbai,< 3L,Organic Grocery,1487.23,
+FIN-00617,ACCT-2701527,21,682042,Kochi,50L+,Fine Dining,81212.64,jackson.shere.527@synth-blackout.example
+FIN-00618,ACCT-2701126,20,682030,Kochi,6L - 10L,Artisan Coffee,817.22,
+FIN-00619,ACCT-2702321,21,600130,Chennai,30L - 50L,Wellness Clinic,69576.87,
+FIN-00620,ACCT-2702136,25,600113,Chennai,< 3L,Electronics Hub,1572.15,gaurangi.deshmukh.1136@synth-blackout.example
+FIN-00621,ACCT-2702099,33,500034,Hyderabad,10L - 18L,Fine Dining,10721.48,
+FIN-00622,ACCT-2702274,61,600128,Chennai,30L - 50L,Diagnostic Lab,88725.9,
+FIN-00623,ACCT-2701703,36,411014,Pune,3L - 6L,Wellness Clinic,1548.84,
+FIN-00624,ACCT-2701634,74,302039,Jaipur,50L+,Specialty Pharmacy,22169.44,
+FIN-00625,ACCT-2701276,67,411091,Pune,18L - 30L,EV Charging,93732.24,
+FIN-00626,ACCT-2701928,40,400093,Mumbai,3L - 6L,Luxury Boutique,1157.61,
+FIN-00627,ACCT-2701831,32,110075,Delhi,10L - 18L,Home Essentials,1873.7,oviya.palla.831@synth-blackout.example
+FIN-00628,ACCT-2701512,64,500099,Hyderabad,18L - 30L,Artisan Coffee,85502.98,
+FIN-00629,ACCT-2702366,20,411018,Pune,3L - 6L,Fine Dining,2659.24,
+FIN-00630,ACCT-2701248,24,400050,Mumbai,3L - 6L,Luxury Boutique,960.64,
+FIN-00631,ACCT-2701758,30,400050,Mumbai,18L - 30L,Artisan Coffee,2121.61,
+FIN-00632,ACCT-2701461,34,682030,Kochi,3L - 6L,Artisan Coffee,651.28,
+FIN-00633,ACCT-2702259,30,302015,Jaipur,6L - 10L,Diagnostic Lab,1420.13,kavya.misra.1259@synth-blackout.example
+FIN-00634,ACCT-2702294,19,500095,Hyderabad,10L - 18L,Home Essentials,60540.09,
+FIN-00635,ACCT-2701875,40,400072,Mumbai,18L - 30L,Fine Dining,1444.29,nirja.lall.875@synth-blackout.example
+FIN-00636,ACCT-2701223,38,600017,Chennai,6L - 10L,Fine Dining,1557.72,varenya.kibe.223@synth-blackout.example
+FIN-00637,ACCT-2701811,35,110075,Delhi,< 3L,Luxury Boutique,1008.32,xiti.bir.811@synth-blackout.example
+FIN-00638,ACCT-2702237,51,560037,Bengaluru,3L - 6L,Specialty Pharmacy,1726.85,
+FIN-00639,ACCT-2701533,39,500032,Hyderabad,< 3L,Organic Grocery,1185.2,
+FIN-00640,ACCT-2701270,37,500034,Hyderabad,< 3L,Specialty Pharmacy,3978.59,
+FIN-00641,ACCT-2701767,42,600096,Chennai,18L - 30L,Quick Service,1240.13,raghav.kunda.767@synth-blackout.example
+FIN-00642,ACCT-2701115,42,110075,Delhi,3L - 6L,Organic Grocery,832.46,
+FIN-00643,ACCT-2701369,61,500098,Hyderabad,50L+,Electronics Hub,50624.29,banjeet.muni.369@synth-blackout.example
+FIN-00644,ACCT-2701372,29,500081,Hyderabad,6L - 10L,Wellness Clinic,3428.1,
+FIN-00645,ACCT-2701934,39,400001,Mumbai,6L - 10L,Artisan Coffee,1697.9,
+FIN-00646,ACCT-2701052,27,500001,Hyderabad,6L - 10L,Fine Dining,4064.67,
+FIN-00647,ACCT-2701715,29,560001,Bengaluru,6L - 10L,Wellness Clinic,1581.31,
+FIN-00648,ACCT-2701586,27,400093,Mumbai,3L - 6L,Wellness Clinic,3182.14,
+FIN-00649,ACCT-2701080,31,682018,Kochi,3L - 6L,Specialty Pharmacy,5625.9,
+FIN-00650,ACCT-2702015,37,560103,Bengaluru,10L - 18L,Luxury Boutique,1161.25,naksh.chopra.1015@synth-blackout.example
+FIN-00651,ACCT-2701523,44,500001,Hyderabad,6L - 10L,Organic Grocery,1526.45,
+FIN-00652,ACCT-2702248,25,500081,Hyderabad,6L - 10L,Electronics Hub,1499.08,
+FIN-00653,ACCT-2701049,55,500034,Hyderabad,3L - 6L,Quick Service,1936.7,
+FIN-00654,ACCT-2702139,39,110048,Delhi,6L - 10L,Electronics Hub,2354.81,
+FIN-00655,ACCT-2701642,31,411057,Pune,6L - 10L,Artisan Coffee,1114.47,
+FIN-00656,ACCT-2701623,28,560066,Bengaluru,18L - 30L,Electronics Hub,804.53,
+FIN-00657,ACCT-2701716,23,682018,Kochi,6L - 10L,Electronics Hub,1335.17,shravya.chahal.716@synth-blackout.example
+FIN-00658,ACCT-2701398,23,682020,Kochi,< 3L,Luxury Boutique,914.68,
+FIN-00659,ACCT-2702370,74,411094,Pune,6L - 10L,Home Essentials,20013.02,
+FIN-00660,ACCT-2701792,27,600020,Chennai,6L - 10L,Diagnostic Lab,1564.29,
+FIN-00661,ACCT-2701506,25,600096,Chennai,< 3L,Diagnostic Lab,696.33,
+FIN-00662,ACCT-2701561,31,302015,Jaipur,10L - 18L,Home Essentials,2789.83,owen.padmanabhan.561@synth-blackout.example
+FIN-00663,ACCT-2701783,19,411092,Pune,50L+,Electronics Hub,27977.37,samaksh.samra.783@synth-blackout.example
+FIN-00664,ACCT-2701843,31,560103,Bengaluru,3L - 6L,Wellness Clinic,2487.67,
+FIN-00665,ACCT-2701764,33,411038,Pune,6L - 10L,Diagnostic Lab,686.48,jai.bhagat.764@synth-blackout.example
+FIN-00666,ACCT-2701274,36,302017,Jaipur,6L - 10L,Home Essentials,1821.24,
+FIN-00667,ACCT-2701446,41,411057,Pune,6L - 10L,Quick Service,858.61,
+FIN-00668,ACCT-2702155,27,682030,Kochi,10L - 18L,Electronics Hub,1288.38,
+FIN-00669,ACCT-2701569,25,411045,Pune,10L - 18L,Home Essentials,2562.71,
+FIN-00670,ACCT-2701667,22,400093,Mumbai,6L - 10L,Fine Dining,4329.13,
+FIN-00671,ACCT-2701320,30,682020,Kochi,3L - 6L,Luxury Boutique,2781.65,rohan.walia.320@synth-blackout.example
+FIN-00672,ACCT-2701705,31,500034,Hyderabad,18L - 30L,Diagnostic Lab,1097.18,
+FIN-00673,ACCT-2701259,31,411001,Pune,10L - 18L,Quick Service,1279.33,
+FIN-00674,ACCT-2701488,22,560037,Bengaluru,< 3L,Wellness Clinic,1437.22,
+FIN-00675,ACCT-2701036,41,500034,Hyderabad,10L - 18L,Wellness Clinic,3980.51,bhavika.thaker.36@synth-blackout.example
+FIN-00676,ACCT-2701464,53,600017,Chennai,10L - 18L,Quick Service,2823.2,
+FIN-00677,ACCT-2701208,41,500081,Hyderabad,10L - 18L,Fine Dining,1656.81,ikshita.korpal.208@synth-blackout.example
+FIN-00678,ACCT-2701305,28,682030,Kochi,3L - 6L,Artisan Coffee,1420.82,aachal.mukherjee.305@synth-blackout.example
+FIN-00679,ACCT-2701786,71,500096,Hyderabad,< 3L,Quick Service,82235.4,netra.gala.786@synth-blackout.example
+FIN-00680,ACCT-2701630,45,411038,Pune,< 3L,Fine Dining,614.89,ishwar.bumb.630@synth-blackout.example
+FIN-00681,ACCT-2701750,59,560001,Bengaluru,10L - 18L,Fine Dining,5561.07,tara.ratta.750@synth-blackout.example
+FIN-00682,ACCT-2702311,46,110001,Delhi,6L - 10L,Organic Grocery,766.43,gabriel.ramanathan.1311@synth-blackout.example
+FIN-00683,ACCT-2702004,43,302015,Jaipur,10L - 18L,Fine Dining,976.46,
+FIN-00684,ACCT-2701629,34,682016,Kochi,18L - 30L,Luxury Boutique,1007.58,
+FIN-00685,ACCT-2701697,26,600017,Chennai,10L - 18L,Organic Grocery,2066.59,laksh.venkataraman.697@synth-blackout.example
+FIN-00686,ACCT-2701448,27,560034,Bengaluru,10L - 18L,Quick Service,662.06,garima.lal.448@synth-blackout.example
+FIN-00687,ACCT-2701021,27,560078,Bengaluru,10L - 18L,Organic Grocery,1202.54,
+FIN-00688,ACCT-2701901,28,600042,Chennai,3L - 6L,Artisan Coffee,637.44,
+FIN-00689,ACCT-2701041,21,682041,Kochi,3L - 6L,Diagnostic Lab,58612.54,
+FIN-00690,ACCT-2701048,25,682016,Kochi,3L - 6L,Quick Service,1456.88,liam.kumer.48@synth-blackout.example
+FIN-00691,ACCT-2701981,20,302020,Jaipur,6L - 10L,Diagnostic Lab,1157.0,nirja.varkey.981@synth-blackout.example
+FIN-00692,ACCT-2701181,31,500016,Hyderabad,18L - 30L,Luxury Boutique,1425.06,
+FIN-00693,ACCT-2701279,37,302015,Jaipur,10L - 18L,Luxury Boutique,525.18,
+FIN-00694,ACCT-2701060,21,302037,Jaipur,3L - 6L,Diagnostic Lab,22661.71,
+FIN-00695,ACCT-2701956,49,302017,Jaipur,3L - 6L,Fine Dining,729.13,onkar.walia.956@synth-blackout.example
+FIN-00696,ACCT-2702035,29,500016,Hyderabad,6L - 10L,Home Essentials,775.66,jack.sinha.1035@synth-blackout.example
+FIN-00697,ACCT-2701232,33,560078,Bengaluru,6L - 10L,Organic Grocery,3936.5,vivaan.balan.232@synth-blackout.example
+FIN-00698,ACCT-2701941,49,500034,Hyderabad,6L - 10L,Home Essentials,3367.59,
+FIN-00699,ACCT-2702025,19,560119,Bengaluru,10L - 18L,Quick Service,26709.59,
+FIN-00700,ACCT-2701044,32,500001,Hyderabad,10L - 18L,Fine Dining,4358.55,
+FIN-00701,ACCT-2702305,31,682018,Kochi,< 3L,Artisan Coffee,168.9,
+FIN-00702,ACCT-2701857,45,682018,Kochi,< 3L,Specialty Pharmacy,3505.98,
+FIN-00703,ACCT-2701304,28,411014,Pune,6L - 10L,Fine Dining,890.34,
+FIN-00704,ACCT-2702134,39,500016,Hyderabad,18L - 30L,Wellness Clinic,2100.88,
+FIN-00705,ACCT-2702369,35,110019,Delhi,< 3L,Organic Grocery,2351.85,jeet.garg.1369@synth-blackout.example
+FIN-00706,ACCT-2701868,21,110094,Delhi,10L - 18L,Organic Grocery,94141.59,
+FIN-00707,ACCT-2701185,36,400050,Mumbai,6L - 10L,Quick Service,2592.93,
+FIN-00708,ACCT-2701005,23,600017,Chennai,3L - 6L,Home Essentials,1792.99,
+FIN-00709,ACCT-2701776,33,560103,Bengaluru,10L - 18L,Quick Service,837.81,
+FIN-00710,ACCT-2702240,27,110019,Delhi,10L - 18L,Quick Service,5469.2,
+FIN-00711,ACCT-2701212,38,600042,Chennai,< 3L,Fine Dining,1550.29,
+FIN-00712,ACCT-2701710,29,560078,Bengaluru,10L - 18L,Specialty Pharmacy,956.77,
+FIN-00713,ACCT-2701524,71,411097,Pune,30L - 50L,Diagnostic Lab,96472.71,
+FIN-00714,ACCT-2701016,19,560117,Bengaluru,50L+,Fine Dining,33154.73,divya.dash.16@synth-blackout.example
+FIN-00715,ACCT-2701290,43,560103,Bengaluru,18L - 30L,Artisan Coffee,3363.01,
+FIN-00716,ACCT-2701490,47,560066,Bengaluru,6L - 10L,Specialty Pharmacy,1102.09,
+FIN-00717,ACCT-2701010,36,400093,Mumbai,6L - 10L,Specialty Pharmacy,1265.85,
+FIN-00718,ACCT-2701608,40,411038,Pune,< 3L,Artisan Coffee,1072.39,
+FIN-00719,ACCT-2702195,29,600001,Chennai,18L - 30L,Artisan Coffee,2610.74,
+FIN-00720,ACCT-2701948,21,682030,Kochi,3L - 6L,Quick Service,2815.8,
+FIN-00721,ACCT-2701631,27,600042,Chennai,3L - 6L,Wellness Clinic,973.86,
+FIN-00722,ACCT-2702159,42,682001,Kochi,3L - 6L,Quick Service,5346.34,
+FIN-00723,ACCT-2701432,35,400093,Mumbai,10L - 18L,Wellness Clinic,909.68,
+FIN-00724,ACCT-2701826,35,400053,Mumbai,10L - 18L,Specialty Pharmacy,3594.48,
+FIN-00725,ACCT-2701972,31,600113,Chennai,3L - 6L,Artisan Coffee,803.51,
+FIN-00726,ACCT-2702102,20,560078,Bengaluru,< 3L,Organic Grocery,254.37,christopher.sahni.1102@synth-blackout.example
+FIN-00727,ACCT-2701885,31,302001,Jaipur,6L - 10L,Electronics Hub,1715.64,
+FIN-00728,ACCT-2701520,58,560111,Bengaluru,6L - 10L,Wellness Clinic,40943.49,chakradhar.narula.520@synth-blackout.example
+FIN-00729,ACCT-2701809,21,411092,Pune,30L - 50L,Diagnostic Lab,21907.1,
+FIN-00730,ACCT-2702135,34,411038,Pune,3L - 6L,Organic Grocery,2490.29,
+FIN-00731,ACCT-2701330,26,411057,Pune,3L - 6L,Quick Service,1090.49,
+FIN-00732,ACCT-2702020,26,400072,Mumbai,6L - 10L,Quick Service,2355.83,atharv.kala.1020@synth-blackout.example
+FIN-00733,ACCT-2701949,20,560103,Bengaluru,10L - 18L,Luxury Boutique,3135.68,xavier.dada.949@synth-blackout.example
+FIN-00734,ACCT-2701724,32,411014,Pune,3L - 6L,Electronics Hub,3279.3,samar.chakraborty.724@synth-blackout.example
+FIN-00735,ACCT-2702031,34,682018,Kochi,3L - 6L,Home Essentials,3477.34,
+FIN-00736,ACCT-2702110,36,400001,Mumbai,6L - 10L,Diagnostic Lab,5528.31,
+FIN-00737,ACCT-2701418,61,682041,Kochi,6L - 10L,Flight Booking,32906.01,
+FIN-00738,ACCT-2702220,22,302017,Jaipur,3L - 6L,Specialty Pharmacy,1662.26,
+FIN-00739,ACCT-2701530,29,682020,Kochi,10L - 18L,Wellness Clinic,4834.37,
+FIN-00740,ACCT-2702084,74,600129,Chennai,30L - 50L,EV Charging,77021.29,
+FIN-00741,ACCT-2702279,21,682016,Kochi,10L - 18L,Artisan Coffee,910.19,ekani.mukhopadhyay.1279@synth-blackout.example
+FIN-00742,ACCT-2701073,30,400053,Mumbai,3L - 6L,Luxury Boutique,293.42,zayan.bir.73@synth-blackout.example
+FIN-00743,ACCT-2701906,36,302015,Jaipur,10L - 18L,Luxury Boutique,451.19,hemani.prashad.906@synth-blackout.example
+FIN-00744,ACCT-2701937,21,682030,Kochi,6L - 10L,Quick Service,509.7,upma.oommen.937@synth-blackout.example
+FIN-00745,ACCT-2701771,33,110075,Delhi,3L - 6L,Artisan Coffee,569.28,
+FIN-00746,ACCT-2702096,67,500096,Hyderabad,18L - 30L,Organic Grocery,83016.91,owen.wason.1096@synth-blackout.example
+FIN-00747,ACCT-2701543,29,400050,Mumbai,6L - 10L,Luxury Boutique,1440.79,
+FIN-00748,ACCT-2701003,67,400112,Mumbai,6L - 10L,Metro Transit,74740.0,
+FIN-00749,ACCT-2701836,48,560066,Bengaluru,10L - 18L,Artisan Coffee,2390.4,
+FIN-00750,ACCT-2701407,40,600113,Chennai,3L - 6L,Artisan Coffee,410.61,
+FIN-00751,ACCT-2701989,21,400076,Mumbai,18L - 30L,Electronics Hub,2698.65,faras.rama.989@synth-blackout.example
+FIN-00752,ACCT-2702332,27,560103,Bengaluru,6L - 10L,Luxury Boutique,2103.4,
+FIN-00753,ACCT-2701449,31,411014,Pune,10L - 18L,Quick Service,1097.78,vedhika.sane.449@synth-blackout.example
+FIN-00754,ACCT-2701321,50,500034,Hyderabad,18L - 30L,Organic Grocery,5178.13,
+FIN-00755,ACCT-2701982,45,600020,Chennai,10L - 18L,Specialty Pharmacy,1915.16,nisha.nazareth.982@synth-blackout.example
+FIN-00756,ACCT-2701999,47,600001,Chennai,3L - 6L,Wellness Clinic,3778.54,
+FIN-00757,ACCT-2701133,25,560103,Bengaluru,< 3L,Electronics Hub,3030.15,geetika.dalal.133@synth-blackout.example
+FIN-00758,ACCT-2701749,50,500032,Hyderabad,6L - 10L,Electronics Hub,2349.83,aishani.ahluwalia.749@synth-blackout.example
+FIN-00759,ACCT-2701084,43,400093,Mumbai,6L - 10L,Electronics Hub,2490.67,
+FIN-00760,ACCT-2701381,40,600017,Chennai,3L - 6L,Home Essentials,2956.98,
+FIN-00761,ACCT-2701509,33,110075,Delhi,6L - 10L,Diagnostic Lab,2456.97,
+FIN-00762,ACCT-2701361,37,400072,Mumbai,18L - 30L,Organic Grocery,682.16,
+FIN-00763,ACCT-2701295,35,411018,Pune,3L - 6L,Fine Dining,4269.41,kevin.brar.295@synth-blackout.example
+FIN-00764,ACCT-2702233,24,560103,Bengaluru,3L - 6L,Wellness Clinic,569.92,yagnesh.anand.1233@synth-blackout.example
+FIN-00765,ACCT-2701196,28,302004,Jaipur,6L - 10L,Specialty Pharmacy,1416.2,
+FIN-00766,ACCT-2701994,44,110016,Delhi,6L - 10L,Electronics Hub,1771.61,david.narain.994@synth-blackout.example
+FIN-00767,ACCT-2701233,40,600017,Chennai,6L - 10L,Artisan Coffee,1024.67,
+FIN-00768,ACCT-2701908,32,400093,Mumbai,3L - 6L,Artisan Coffee,5475.07,
+FIN-00769,ACCT-2701237,64,411091,Pune,10L - 18L,Fine Dining,57786.85,
+FIN-00770,ACCT-2702293,20,411057,Pune,6L - 10L,Fine Dining,1144.31,oviya.bedi.1293@synth-blackout.example
+FIN-00771,ACCT-2701403,38,110048,Delhi,10L - 18L,Home Essentials,1291.08,
+FIN-00772,ACCT-2702126,58,600129,Chennai,10L - 18L,Flight Booking,57196.19,fitan.mani.1126@synth-blackout.example
+FIN-00773,ACCT-2701791,64,411094,Pune,10L - 18L,Streaming Media,85765.16,
+FIN-00774,ACCT-2701819,29,560034,Bengaluru,6L - 10L,Luxury Boutique,3415.13,
+FIN-00775,ACCT-2702083,71,560111,Bengaluru,3L - 6L,Streaming Media,42657.21,bishakha.nath.1083@synth-blackout.example
+FIN-00776,ACCT-2701842,35,411014,Pune,6L - 10L,Organic Grocery,677.26,edhitha.rajan.842@synth-blackout.example
+FIN-00777,ACCT-2701643,25,500084,Hyderabad,6L - 10L,Wellness Clinic,793.32,
+FIN-00778,ACCT-2702182,42,560103,Bengaluru,10L - 18L,Home Essentials,1061.9,
+FIN-00779,ACCT-2702270,49,600042,Chennai,< 3L,Electronics Hub,988.2,warhi.butala.1270@synth-blackout.example
+FIN-00780,ACCT-2701420,41,500001,Hyderabad,6L - 10L,Organic Grocery,1642.78,vaishnavi.narayan.420@synth-blackout.example
+FIN-00781,ACCT-2701557,33,110048,Delhi,6L - 10L,Wellness Clinic,2503.49,
+FIN-00782,ACCT-2701231,21,110098,Delhi,18L - 30L,Luxury Boutique,30238.68,
+FIN-00783,ACCT-2702021,24,110048,Delhi,3L - 6L,Luxury Boutique,870.5,
+FIN-00784,ACCT-2701262,29,560103,Bengaluru,6L - 10L,Home Essentials,1323.73,
+FIN-00785,ACCT-2701862,24,682016,Kochi,10L - 18L,Luxury Boutique,1979.8,
+FIN-00786,ACCT-2701653,30,560034,Bengaluru,6L - 10L,Specialty Pharmacy,7051.9,ayaan.verma.653@synth-blackout.example
+FIN-00787,ACCT-2702058,29,682020,Kochi,10L - 18L,Quick Service,1324.04,
+FIN-00788,ACCT-2701202,30,400053,Mumbai,6L - 10L,Quick Service,2921.36,charvi.bahl.202@synth-blackout.example
+FIN-00789,ACCT-2702231,20,411038,Pune,6L - 10L,Diagnostic Lab,748.49,ishita.vaidya.1231@synth-blackout.example
+FIN-00790,ACCT-2701199,32,302004,Jaipur,3L - 6L,Luxury Boutique,1096.41,pushti.dugar.199@synth-blackout.example
+FIN-00791,ACCT-2701039,45,110075,Delhi,6L - 10L,Diagnostic Lab,1182.38,lajita.shenoy.39@synth-blackout.example
+FIN-00792,ACCT-2701728,25,682020,Kochi,6L - 10L,Quick Service,1172.21,
+FIN-00793,ACCT-2701316,20,600020,Chennai,3L - 6L,Electronics Hub,165.59,
+FIN-00794,ACCT-2701494,36,110075,Delhi,3L - 6L,Specialty Pharmacy,1042.07,
+FIN-00795,ACCT-2702290,26,682001,Kochi,10L - 18L,Specialty Pharmacy,2834.36,
+FIN-00796,ACCT-2701210,67,110097,Delhi,50L+,Streaming Media,61550.55,
+FIN-00797,ACCT-2701549,32,500084,Hyderabad,18L - 30L,Electronics Hub,1259.33,
+FIN-00798,ACCT-2702039,23,600001,Chennai,3L - 6L,Fine Dining,496.16,
+FIN-00799,ACCT-2702056,35,600001,Chennai,10L - 18L,Luxury Boutique,5488.93,daksh.gopal.1056@synth-blackout.example
+FIN-00800,ACCT-2701382,29,411057,Pune,10L - 18L,Luxury Boutique,1305.35,
+FIN-00801,ACCT-2702117,50,500032,Hyderabad,6L - 10L,Quick Service,303.01,
+FIN-00802,ACCT-2701447,58,682041,Kochi,30L - 50L,Organic Grocery,78008.0,
+FIN-00803,ACCT-2701922,37,110019,Delhi,6L - 10L,Fine Dining,991.13,
+FIN-00804,ACCT-2701679,28,500032,Hyderabad,3L - 6L,Artisan Coffee,486.44,
+FIN-00805,ACCT-2701756,33,411001,Pune,6L - 10L,Diagnostic Lab,1107.05,yahvi.kibe.756@synth-blackout.example
+FIN-00806,ACCT-2701043,19,600128,Chennai,18L - 30L,Metro Transit,58038.58,abha.dua.43@synth-blackout.example
+FIN-00807,ACCT-2701616,42,560001,Bengaluru,6L - 10L,Electronics Hub,719.45,
+FIN-00808,ACCT-2701795,27,400072,Mumbai,3L - 6L,Specialty Pharmacy,1327.83,
+FIN-00809,ACCT-2701359,21,600127,Chennai,3L - 6L,Metro Transit,52906.54,
+FIN-00810,ACCT-2701801,38,560078,Bengaluru,18L - 30L,Electronics Hub,978.3,
+FIN-00811,ACCT-2701598,64,400109,Mumbai,30L - 50L,Metro Transit,43008.91,
+FIN-00812,ACCT-2701725,51,302004,Jaipur,6L - 10L,Electronics Hub,1713.13,
+FIN-00813,ACCT-2702064,28,682001,Kochi,10L - 18L,Electronics Hub,5447.04,
+FIN-00814,ACCT-2701595,71,110097,Delhi,6L - 10L,Luxury Boutique,88838.14,
+FIN-00815,ACCT-2701132,31,110025,Delhi,3L - 6L,Wellness Clinic,717.33,
+FIN-00816,ACCT-2701191,35,110001,Delhi,10L - 18L,Diagnostic Lab,979.86,
+FIN-00817,ACCT-2701711,42,600020,Chennai,6L - 10L,Diagnostic Lab,1138.31,charles.nayak.711@synth-blackout.example
+FIN-00818,ACCT-2701610,20,110016,Delhi,18L - 30L,Diagnostic Lab,1158.28,
+FIN-00819,ACCT-2702158,23,500032,Hyderabad,10L - 18L,Fine Dining,2361.28,
+FIN-00820,ACCT-2701471,28,400072,Mumbai,18L - 30L,Fine Dining,6719.28,
+FIN-00821,ACCT-2702125,45,400072,Mumbai,10L - 18L,Quick Service,1369.5,
+FIN-00822,ACCT-2701001,19,110099,Delhi,50L+,Flight Booking,76587.69,fariq.arya.1@synth-blackout.example
+FIN-00823,ACCT-2701028,71,302035,Jaipur,30L - 50L,Electronics Hub,28491.99,
+FIN-00824,ACCT-2702143,41,302015,Jaipur,< 3L,Quick Service,1697.42,
+FIN-00825,ACCT-2701897,29,500084,Hyderabad,6L - 10L,Artisan Coffee,1489.34,zayan.bhasin.897@synth-blackout.example
+FIN-00826,ACCT-2701890,34,411018,Pune,< 3L,Home Essentials,13474.09,
+FIN-00827,ACCT-2701752,43,600001,Chennai,18L - 30L,Wellness Clinic,1241.28,
+FIN-00828,ACCT-2701746,47,400053,Mumbai,3L - 6L,Diagnostic Lab,1332.35,
+FIN-00829,ACCT-2701614,21,400093,Mumbai,3L - 6L,Fine Dining,792.45,reyansh.chakraborty.614@synth-blackout.example
+FIN-00830,ACCT-2701136,35,411038,Pune,18L - 30L,Artisan Coffee,655.7,
+FIN-00831,ACCT-2701692,35,560103,Bengaluru,3L - 6L,Diagnostic Lab,2616.48,tarak.sarin.692@synth-blackout.example
+FIN-00832,ACCT-2701514,40,110075,Delhi,10L - 18L,Quick Service,1070.9,
+FIN-00833,ACCT-2701123,39,302017,Jaipur,3L - 6L,Artisan Coffee,1803.37,
+FIN-00834,ACCT-2701121,43,110048,Delhi,10L - 18L,Home Essentials,3134.14,qadim.mishra.121@synth-blackout.example
+FIN-00835,ACCT-2701138,20,110019,Delhi,3L - 6L,Luxury Boutique,776.84,
+FIN-00836,ACCT-2701143,71,560117,Bengaluru,10L - 18L,Metro Transit,71606.36,damini.mukhopadhyay.143@synth-blackout.example
+FIN-00837,ACCT-2701513,24,682016,Kochi,10L - 18L,Electronics Hub,617.61,
+FIN-00838,ACCT-2701264,38,302004,Jaipur,6L - 10L,Fine Dining,2066.49,
+FIN-00839,ACCT-2701685,19,110094,Delhi,6L - 10L,Home Essentials,51656.91,samarth.boase.685@synth-blackout.example
+FIN-00840,ACCT-2702114,19,560111,Bengaluru,6L - 10L,Home Essentials,60099.0,pooja.edwin.1114@synth-blackout.example
+FIN-00841,ACCT-2701387,22,560034,Bengaluru,< 3L,Fine Dining,2483.73,yashasvi.ramachandran.387@synth-blackout.example
+FIN-00842,ACCT-2701097,21,411094,Pune,50L+,Quick Service,33176.31,
+FIN-00843,ACCT-2702156,33,411001,Pune,3L - 6L,Wellness Clinic,882.9,
+FIN-00844,ACCT-2701466,22,411045,Pune,10L - 18L,Artisan Coffee,3888.77,
+FIN-00845,ACCT-2702347,35,560034,Bengaluru,18L - 30L,Diagnostic Lab,1557.16,
+FIN-00846,ACCT-2702057,23,400050,Mumbai,3L - 6L,Fine Dining,4267.91,
+FIN-00847,ACCT-2701913,40,110025,Delhi,10L - 18L,Quick Service,1919.83,
+FIN-00848,ACCT-2701401,33,682030,Kochi,6L - 10L,Specialty Pharmacy,3075.29,
+FIN-00849,ACCT-2701970,64,560111,Bengaluru,10L - 18L,Organic Grocery,33261.24,nakul.ramakrishnan.970@synth-blackout.example
+FIN-00850,ACCT-2701532,20,400050,Mumbai,6L - 10L,Artisan Coffee,1668.0,osha.sandhu.532@synth-blackout.example
+FIN-00851,ACCT-2702322,29,400053,Mumbai,10L - 18L,Diagnostic Lab,918.64,
+FIN-00852,ACCT-2702191,61,400107,Mumbai,6L - 10L,Wellness Clinic,56027.64,
+FIN-00853,ACCT-2701858,45,302004,Jaipur,6L - 10L,Electronics Hub,2620.8,veer.venkatesh.858@synth-blackout.example
+FIN-00854,ACCT-2701560,28,411018,Pune,6L - 10L,Luxury Boutique,608.84,
+FIN-00855,ACCT-2701336,29,600096,Chennai,< 3L,Diagnostic Lab,599.33,robert.sinha.336@synth-blackout.example
+FIN-00856,ACCT-2701219,71,302035,Jaipur,30L - 50L,Organic Grocery,85122.3,
+FIN-00857,ACCT-2701497,20,682030,Kochi,10L - 18L,Wellness Clinic,1201.05,
+FIN-00858,ACCT-2701093,36,302015,Jaipur,6L - 10L,Electronics Hub,1887.54,
+FIN-00859,ACCT-2701483,37,600096,Chennai,6L - 10L,Specialty Pharmacy,4243.98,
+FIN-00860,ACCT-2701463,44,560078,Bengaluru,6L - 10L,Quick Service,1304.68,
+FIN-00861,ACCT-2701915,67,302037,Jaipur,6L - 10L,Organic Grocery,95239.76,amara.sethi.915@synth-blackout.example
+FIN-00862,ACCT-2701951,44,302015,Jaipur,3L - 6L,Organic Grocery,1638.07,ayaan.mital.951@synth-blackout.example
+FIN-00863,ACCT-2701573,29,682018,Kochi,3L - 6L,Quick Service,4333.98,
+FIN-00864,ACCT-2701612,42,500084,Hyderabad,10L - 18L,Artisan Coffee,1154.38,
+FIN-00865,ACCT-2702219,39,600042,Chennai,3L - 6L,Diagnostic Lab,921.31,
+FIN-00866,ACCT-2701045,49,110001,Delhi,6L - 10L,Specialty Pharmacy,2812.5,
+FIN-00867,ACCT-2702307,21,500034,Hyderabad,10L - 18L,Specialty Pharmacy,1849.67,
+FIN-00868,ACCT-2701065,28,400072,Mumbai,6L - 10L,Electronics Hub,2556.76,
+FIN-00869,ACCT-2701534,26,500032,Hyderabad,< 3L,Artisan Coffee,864.12,
+FIN-00870,ACCT-2702272,34,560103,Bengaluru,10L - 18L,Diagnostic Lab,7621.29,
+FIN-00871,ACCT-2701263,71,400107,Mumbai,18L - 30L,Luxury Boutique,28008.28,
+FIN-00872,ACCT-2701239,38,400001,Mumbai,10L - 18L,Diagnostic Lab,549.67,radha.zacharia.239@synth-blackout.example
+FIN-00873,ACCT-2701025,39,500034,Hyderabad,< 3L,Quick Service,686.55,
+FIN-00874,ACCT-2701554,35,560034,Bengaluru,3L - 6L,Specialty Pharmacy,2711.41,
+FIN-00875,ACCT-2701688,47,302020,Jaipur,6L - 10L,Diagnostic Lab,422.24,
+FIN-00876,ACCT-2701371,20,400053,Mumbai,6L - 10L,Electronics Hub,729.78,
+FIN-00877,ACCT-2701074,43,600001,Chennai,6L - 10L,Electronics Hub,6625.53,
+FIN-00878,ACCT-2702257,46,560066,Bengaluru,3L - 6L,Artisan Coffee,1118.41,
+FIN-00879,ACCT-2701174,26,560034,Bengaluru,6L - 10L,Specialty Pharmacy,2335.88,
+FIN-00880,ACCT-2701145,58,500096,Hyderabad,10L - 18L,Electronics Hub,14240.35,jeevika.yohannan.145@synth-blackout.example
+FIN-00881,ACCT-2701772,33,682020,Kochi,3L - 6L,Fine Dining,3145.12,
+FIN-00882,ACCT-2701402,67,302039,Jaipur,50L+,Cloud SaaS,93842.92,
+FIN-00883,ACCT-2701650,37,110019,Delhi,6L - 10L,Luxury Boutique,4748.37,naveen.bail.650@synth-blackout.example
+FIN-00884,ACCT-2702282,52,110001,Delhi,< 3L,Quick Service,531.89,
+FIN-00885,ACCT-2702300,37,411038,Pune,6L - 10L,Diagnostic Lab,884.9,
+FIN-00886,ACCT-2702222,38,302020,Jaipur,6L - 10L,Organic Grocery,2117.34,
+FIN-00887,ACCT-2702171,33,302020,Jaipur,10L - 18L,Artisan Coffee,1300.3,
+FIN-00888,ACCT-2701953,43,600017,Chennai,18L - 30L,Wellness Clinic,2482.4,
+FIN-00889,ACCT-2701965,43,560037,Bengaluru,18L - 30L,Home Essentials,630.36,shivansh.karpe.965@synth-blackout.example
+FIN-00890,ACCT-2702277,34,682020,Kochi,6L - 10L,Specialty Pharmacy,497.29,
+FIN-00891,ACCT-2701604,41,560034,Bengaluru,3L - 6L,Artisan Coffee,1399.71,ranbir.savant.604@synth-blackout.example
+FIN-00892,ACCT-2701963,42,600001,Chennai,3L - 6L,Diagnostic Lab,1531.45,
+FIN-00893,ACCT-2701503,48,302020,Jaipur,10L - 18L,Home Essentials,1852.92,
+FIN-00894,ACCT-2701246,41,600017,Chennai,10L - 18L,Diagnostic Lab,1826.4,hemangini.madan.246@synth-blackout.example
+FIN-00895,ACCT-2702353,67,560119,Bengaluru,10L - 18L,Fine Dining,83834.45,leena.mitter.1353@synth-blackout.example
+FIN-00896,ACCT-2701548,32,682018,Kochi,3L - 6L,Diagnostic Lab,2455.58,
+FIN-00897,ACCT-2701256,20,110048,Delhi,6L - 10L,Luxury Boutique,1078.94,
+FIN-00898,ACCT-2702355,38,500084,Hyderabad,18L - 30L,Organic Grocery,3579.3,
+FIN-00899,ACCT-2701748,67,110097,Delhi,18L - 30L,Electronics Hub,73461.34,
+FIN-00900,ACCT-2701962,29,560066,Bengaluru,< 3L,Wellness Clinic,3858.96,vihaan.warrior.962@synth-blackout.example
+FIN-00901,ACCT-2701751,20,110016,Delhi,18L - 30L,Electronics Hub,1024.92,
+FIN-00902,ACCT-2701197,23,302001,Jaipur,3L - 6L,Electronics Hub,3585.9,
+FIN-00903,ACCT-2701282,26,400050,Mumbai,3L - 6L,Diagnostic Lab,5747.19,
+FIN-00904,ACCT-2701363,30,110075,Delhi,< 3L,Specialty Pharmacy,3457.97,
+FIN-00905,ACCT-2702285,34,500081,Hyderabad,18L - 30L,Home Essentials,11825.75,arjun.banerjee.1285@synth-blackout.example
+FIN-00906,ACCT-2701691,33,411018,Pune,18L - 30L,Fine Dining,1858.27,rachit.saraf.691@synth-blackout.example
+FIN-00907,ACCT-2701498,61,110094,Delhi,< 3L,Cloud SaaS,21570.24,
+FIN-00908,ACCT-2701888,67,682042,Kochi,18L - 30L,Cloud SaaS,73442.54,
+FIN-00909,ACCT-2701600,26,600001,Chennai,10L - 18L,Luxury Boutique,5112.1,
+FIN-00910,ACCT-2701796,67,560111,Bengaluru,30L - 50L,Wellness Clinic,82554.24,
+FIN-00911,ACCT-2701736,61,560119,Bengaluru,6L - 10L,Artisan Coffee,41373.85,
+FIN-00912,ACCT-2701102,30,400001,Mumbai,10L - 18L,Luxury Boutique,2423.81,
+FIN-00913,ACCT-2702070,24,302020,Jaipur,10L - 18L,Diagnostic Lab,6536.45,
+FIN-00914,ACCT-2701828,46,560037,Bengaluru,10L - 18L,Specialty Pharmacy,5932.11,
+FIN-00915,ACCT-2701835,21,560114,Bengaluru,50L+,Quick Service,75221.67,
+FIN-00916,ACCT-2701399,20,500001,Hyderabad,6L - 10L,Organic Grocery,1149.59,
+FIN-00917,ACCT-2701458,37,110025,Delhi,3L - 6L,Diagnostic Lab,700.41,
+FIN-00918,ACCT-2701455,20,302015,Jaipur,18L - 30L,Home Essentials,1076.99,
+FIN-00919,ACCT-2702054,67,560117,Bengaluru,10L - 18L,Wellness Clinic,63210.36,zashil.dua.1054@synth-blackout.example
+FIN-00920,ACCT-2702174,20,600020,Chennai,18L - 30L,Home Essentials,1692.7,arin.sahota.1174@synth-blackout.example
+FIN-00921,ACCT-2702148,26,400093,Mumbai,3L - 6L,Fine Dining,1427.13,
+FIN-00922,ACCT-2701924,35,682018,Kochi,3L - 6L,Home Essentials,1912.11,yadavi.baral.924@synth-blackout.example
+FIN-00923,ACCT-2702005,37,600096,Chennai,3L - 6L,Artisan Coffee,820.1,madhav.parsa.1005@synth-blackout.example
+FIN-00924,ACCT-2702368,34,110001,Delhi,10L - 18L,Electronics Hub,2674.05,ekantika.suresh.1368@synth-blackout.example
+FIN-00925,ACCT-2701360,45,110019,Delhi,3L - 6L,Artisan Coffee,2398.33,
+FIN-00926,ACCT-2701704,35,560001,Bengaluru,6L - 10L,Luxury Boutique,617.43,
+FIN-00927,ACCT-2701734,26,600113,Chennai,10L - 18L,Diagnostic Lab,9147.98,
+FIN-00928,ACCT-2701541,51,400076,Mumbai,3L - 6L,Wellness Clinic,1504.7,udyati.bail.541@synth-blackout.example
+FIN-00929,ACCT-2702315,54,411014,Pune,18L - 30L,Fine Dining,898.05,
+FIN-00930,ACCT-2701421,41,411057,Pune,6L - 10L,Specialty Pharmacy,3200.49,
+FIN-00931,ACCT-2701095,30,411057,Pune,10L - 18L,Quick Service,1062.15,lucky.garde.95@synth-blackout.example
+FIN-00932,ACCT-2701452,33,302001,Jaipur,6L - 10L,Quick Service,1781.83,
+FIN-00933,ACCT-2702363,40,682016,Kochi,6L - 10L,Organic Grocery,4970.23,aadhya.kata.1363@synth-blackout.example
+FIN-00934,ACCT-2701977,58,302035,Jaipur,18L - 30L,Luxury Boutique,88425.21,
+FIN-00935,ACCT-2701240,37,560034,Bengaluru,< 3L,Diagnostic Lab,1561.67,
+FIN-00936,ACCT-2702098,40,302015,Jaipur,< 3L,Specialty Pharmacy,9642.26,
+FIN-00937,ACCT-2701529,26,560103,Bengaluru,3L - 6L,Specialty Pharmacy,548.68,
+FIN-00938,ACCT-2701777,37,400001,Mumbai,10L - 18L,Wellness Clinic,2893.47,
+FIN-00939,ACCT-2701368,48,411057,Pune,18L - 30L,Quick Service,622.29,
+FIN-00940,ACCT-2702002,54,682016,Kochi,< 3L,Artisan Coffee,4031.3,upadhriti.de.1002@synth-blackout.example
+FIN-00941,ACCT-2701797,44,560037,Bengaluru,3L - 6L,Luxury Boutique,2145.03,
+FIN-00942,ACCT-2701978,31,411018,Pune,10L - 18L,Home Essentials,1826.05,anay.shere.978@synth-blackout.example
+FIN-00943,ACCT-2701395,36,560078,Bengaluru,10L - 18L,Diagnostic Lab,1021.17,wazir.andra.395@synth-blackout.example
+FIN-00944,ACCT-2701873,20,500034,Hyderabad,< 3L,Artisan Coffee,1076.96,
+FIN-00945,ACCT-2701198,35,600001,Chennai,3L - 6L,Wellness Clinic,2063.58,
+FIN-00946,ACCT-2702308,34,600001,Chennai,18L - 30L,Quick Service,867.07,daksh.venkatesh.1308@synth-blackout.example
+FIN-00947,ACCT-2701649,44,400093,Mumbai,6L - 10L,Luxury Boutique,791.0,avi.bala.649@synth-blackout.example
+FIN-00948,ACCT-2701645,20,411045,Pune,6L - 10L,Home Essentials,2230.32,anika.tak.645@synth-blackout.example
+FIN-00949,ACCT-2701094,22,400050,Mumbai,< 3L,Quick Service,553.64,daniel.setty.94@synth-blackout.example
+FIN-00950,ACCT-2701860,19,682041,Kochi,18L - 30L,Streaming Media,26120.24,
+FIN-00951,ACCT-2702310,31,400072,Mumbai,6L - 10L,Diagnostic Lab,198.49,
+FIN-00952,ACCT-2701590,36,560037,Bengaluru,6L - 10L,Organic Grocery,1882.81,isaac.luthra.590@synth-blackout.example
+FIN-00953,ACCT-2701944,32,600001,Chennai,< 3L,Electronics Hub,2244.06,
+FIN-00954,ACCT-2701663,34,411014,Pune,3L - 6L,Artisan Coffee,2949.04,
+FIN-00955,ACCT-2701124,71,411092,Pune,6L - 10L,EV Charging,43754.76,
+FIN-00956,ACCT-2701781,35,682020,Kochi,6L - 10L,Luxury Boutique,670.62,chatresh.parsa.781@synth-blackout.example
+FIN-00957,ACCT-2701698,34,110016,Delhi,3L - 6L,Home Essentials,2679.72,
+FIN-00958,ACCT-2701293,34,600042,Chennai,< 3L,Organic Grocery,958.15,
+FIN-00959,ACCT-2701930,42,600096,Chennai,6L - 10L,Home Essentials,3576.78,
+FIN-00960,ACCT-2701325,24,600042,Chennai,3L - 6L,Fine Dining,4503.77,sudiksha.pall.325@synth-blackout.example
+FIN-00961,ACCT-2702086,44,500032,Hyderabad,3L - 6L,Wellness Clinic,1762.07,
+FIN-00962,ACCT-2701495,24,560078,Bengaluru,< 3L,Artisan Coffee,1958.44,
+FIN-00963,ACCT-2701973,64,560119,Bengaluru,< 3L,Luxury Boutique,90925.21,
+FIN-00964,ACCT-2701971,36,682020,Kochi,3L - 6L,Wellness Clinic,524.22,ekansh.shah.971@synth-blackout.example
+FIN-00965,ACCT-2701696,31,560103,Bengaluru,10L - 18L,Diagnostic Lab,2423.08,urishilla.devi.696@synth-blackout.example
+FIN-00966,ACCT-2702062,19,411092,Pune,6L - 10L,Diagnostic Lab,55541.06,charita.bava.1062@synth-blackout.example
+FIN-00967,ACCT-2701155,39,302015,Jaipur,3L - 6L,Organic Grocery,3984.99,krishna.goda.155@synth-blackout.example
+FIN-00968,ACCT-2701739,47,110001,Delhi,10L - 18L,Artisan Coffee,1263.87,
+FIN-00969,ACCT-2702111,27,110019,Delhi,10L - 18L,Organic Grocery,1377.72,
+FIN-00970,ACCT-2701967,19,600128,Chennai,6L - 10L,Electronics Hub,57330.72,
+FIN-00971,ACCT-2701046,35,110075,Delhi,3L - 6L,Specialty Pharmacy,424.66,
+FIN-00972,ACCT-2702289,34,600113,Chennai,3L - 6L,Wellness Clinic,1361.49,
+FIN-00973,ACCT-2702068,21,600096,Chennai,3L - 6L,Diagnostic Lab,845.98,
+FIN-00974,ACCT-2701644,22,400093,Mumbai,6L - 10L,Luxury Boutique,874.72,lila.keer.644@synth-blackout.example
+FIN-00975,ACCT-2701352,74,600129,Chennai,10L - 18L,Flight Booking,43590.7,
+FIN-00976,ACCT-2701253,42,560078,Bengaluru,3L - 6L,Luxury Boutique,682.82,
+FIN-00977,ACCT-2701333,30,560034,Bengaluru,10L - 18L,Home Essentials,1136.81,balendra.tiwari.333@synth-blackout.example
+FIN-00978,ACCT-2701337,39,682020,Kochi,6L - 10L,Quick Service,1268.15,
+FIN-00979,ACCT-2702235,51,302017,Jaipur,18L - 30L,Artisan Coffee,760.96,
+FIN-00980,ACCT-2702118,40,600096,Chennai,6L - 10L,Home Essentials,1927.94,
+FIN-00981,ACCT-2702190,38,600017,Chennai,18L - 30L,Artisan Coffee,856.37,vihaan.dara.1190@synth-blackout.example
+FIN-00982,ACCT-2701220,23,302004,Jaipur,< 3L,Diagnostic Lab,2961.75,
+FIN-00983,ACCT-2701218,24,600017,Chennai,18L - 30L,Home Essentials,502.24,
+FIN-00984,ACCT-2701544,71,560114,Bengaluru,18L - 30L,Specialty Pharmacy,95226.59,
+FIN-00985,ACCT-2701375,29,400093,Mumbai,3L - 6L,Organic Grocery,473.4,eesha.reddy.375@synth-blackout.example
+FIN-00986,ACCT-2701980,33,600042,Chennai,18L - 30L,Electronics Hub,521.75,
+FIN-00987,ACCT-2702260,28,302004,Jaipur,18L - 30L,Specialty Pharmacy,4454.94,pranav.mitter.1260@synth-blackout.example
+FIN-00988,ACCT-2702236,21,400105,Mumbai,6L - 10L,Specialty Pharmacy,47305.79,
+FIN-00989,ACCT-2702067,20,411045,Pune,18L - 30L,Artisan Coffee,530.94,
+FIN-00990,ACCT-2701013,52,302017,Jaipur,10L - 18L,Quick Service,698.91,mitali.setty.13@synth-blackout.example
+FIN-00991,ACCT-2702160,20,400093,Mumbai,10L - 18L,Specialty Pharmacy,3349.32,yug.kothari.1160@synth-blackout.example
+FIN-00992,ACCT-2701611,21,302001,Jaipur,6L - 10L,Diagnostic Lab,872.96,eiravati.baral.611@synth-blackout.example
+FIN-00993,ACCT-2702181,20,302004,Jaipur,6L - 10L,Fine Dining,1918.91,
+FIN-00994,ACCT-2701110,38,110025,Delhi,6L - 10L,Electronics Hub,1530.04,amara.roy.110@synth-blackout.example
+FIN-00995,ACCT-2701491,20,411045,Pune,6L - 10L,Fine Dining,2734.05,
+FIN-00996,ACCT-2702087,21,560111,Bengaluru,18L - 30L,Specialty Pharmacy,86927.94,
+FIN-00997,ACCT-2701373,20,400093,Mumbai,6L - 10L,Quick Service,5133.85,banjeet.lanka.373@synth-blackout.example
+FIN-00998,ACCT-2701339,45,411018,Pune,3L - 6L,Specialty Pharmacy,3376.38,jalsa.patla.339@synth-blackout.example
+FIN-00999,ACCT-2701805,19,500099,Hyderabad,30L - 50L,Wellness Clinic,18584.14,
+FIN-01000,ACCT-2702091,20,400001,Mumbai,10L - 18L,Quick Service,1241.05,yashodhara.bansal.1091@synth-blackout.example
+FIN-01001,ACCT-2701905,20,682001,Kochi,10L - 18L,Organic Grocery,1032.3,
+FIN-01002,ACCT-2701656,38,600017,Chennai,6L - 10L,Artisan Coffee,3763.36,ryan.shanker.656@synth-blackout.example
+FIN-01003,ACCT-2702145,30,400001,Mumbai,18L - 30L,Wellness Clinic,875.5,
+FIN-01004,ACCT-2701017,31,302017,Jaipur,6L - 10L,Organic Grocery,186.5,
+FIN-01005,ACCT-2701149,36,400001,Mumbai,10L - 18L,Wellness Clinic,709.88,
+FIN-01006,ACCT-2701227,67,411094,Pune,10L - 18L,Cloud SaaS,79615.78,
+FIN-01007,ACCT-2702273,38,560078,Bengaluru,18L - 30L,Electronics Hub,1925.42,idika.borah.1273@synth-blackout.example
+FIN-01008,ACCT-2702050,37,600020,Chennai,< 3L,Quick Service,5089.92,
+FIN-01009,ACCT-2701856,34,560066,Bengaluru,< 3L,Fine Dining,639.41,
+FIN-01010,ACCT-2702095,37,500081,Hyderabad,3L - 6L,Specialty Pharmacy,1185.5,
+FIN-01011,ACCT-2701281,43,682016,Kochi,18L - 30L,Home Essentials,1082.32,
+FIN-01012,ACCT-2701760,38,302001,Jaipur,10L - 18L,Artisan Coffee,2238.07,
+FIN-01013,ACCT-2702223,27,682016,Kochi,6L - 10L,Diagnostic Lab,1020.63,ekalinga.gour.1223@synth-blackout.example
+FIN-01014,ACCT-2701707,38,411057,Pune,3L - 6L,Artisan Coffee,1778.46,
+FIN-01015,ACCT-2701515,27,560078,Bengaluru,6L - 10L,Specialty Pharmacy,2569.57,dakshesh.dewan.515@synth-blackout.example
+FIN-01016,ACCT-2701584,40,411057,Pune,6L - 10L,Quick Service,1380.13,agastya.sankaran.584@synth-blackout.example
+FIN-01017,ACCT-2701596,67,500099,Hyderabad,30L - 50L,Specialty Pharmacy,17801.39,
+FIN-01018,ACCT-2702144,34,682018,Kochi,6L - 10L,Artisan Coffee,2856.84,
+FIN-01019,ACCT-2701076,27,500032,Hyderabad,3L - 6L,Wellness Clinic,2694.89,madhav.chada.76@synth-blackout.example
+FIN-01020,ACCT-2702141,32,682016,Kochi,10L - 18L,Quick Service,702.2,ekta.contractor.1141@synth-blackout.example
+FIN-01021,ACCT-2701054,23,560037,Bengaluru,3L - 6L,Wellness Clinic,1464.45,avi.hora.54@synth-blackout.example
+FIN-01022,ACCT-2701689,39,500016,Hyderabad,< 3L,Luxury Boutique,1898.6,
+FIN-01023,ACCT-2701414,20,560037,Bengaluru,18L - 30L,Electronics Hub,8225.75,onveer.bava.414@synth-blackout.example
+FIN-01024,ACCT-2701429,42,302020,Jaipur,10L - 18L,Luxury Boutique,4883.39,jalsa.parsa.429@synth-blackout.example
+FIN-01025,ACCT-2701570,71,110097,Delhi,6L - 10L,Specialty Pharmacy,21874.72,
+FIN-01026,ACCT-2701230,25,500032,Hyderabad,6L - 10L,Artisan Coffee,988.04,
+FIN-01027,ACCT-2701393,32,500001,Hyderabad,10L - 18L,Specialty Pharmacy,1684.6,ekbal.purohit.393@synth-blackout.example
+FIN-01028,ACCT-2701441,48,600113,Chennai,3L - 6L,Diagnostic Lab,829.72,
+FIN-01029,ACCT-2702022,48,682020,Kochi,3L - 6L,Specialty Pharmacy,2676.26,
+FIN-01030,ACCT-2701406,71,600127,Chennai,50L+,Specialty Pharmacy,95108.8,
+FIN-01031,ACCT-2701840,30,600020,Chennai,< 3L,Wellness Clinic,1188.69,
+FIN-01032,ACCT-2701877,58,500099,Hyderabad,30L - 50L,Fine Dining,73888.14,
+FIN-01033,ACCT-2702063,34,411057,Pune,6L - 10L,Wellness Clinic,5968.65,
+FIN-01034,ACCT-2701309,36,302004,Jaipur,3L - 6L,Specialty Pharmacy,4145.08,
+FIN-01035,ACCT-2701712,64,411092,Pune,3L - 6L,Cloud SaaS,94836.66,
+FIN-01036,ACCT-2701238,45,682030,Kochi,6L - 10L,Organic Grocery,2259.98,
+FIN-01037,ACCT-2701437,46,600020,Chennai,10L - 18L,Quick Service,1074.41,
+FIN-01038,ACCT-2702283,67,560117,Bengaluru,50L+,Flight Booking,59692.61,
+FIN-01039,ACCT-2701098,67,600129,Chennai,6L - 10L,Specialty Pharmacy,61134.48,siddharth.merchant.98@synth-blackout.example
+FIN-01040,ACCT-2701878,40,411045,Pune,10L - 18L,Organic Grocery,4493.95,
+FIN-01041,ACCT-2702221,38,500034,Hyderabad,6L - 10L,Luxury Boutique,5095.95,ojasvi.chhabra.1221@synth-blackout.example
+FIN-01042,ACCT-2701063,37,411018,Pune,3L - 6L,Quick Service,854.24,harsh.chauhan.63@synth-blackout.example
+FIN-01043,ACCT-2701470,25,600042,Chennai,6L - 10L,Home Essentials,1456.74,
+FIN-01044,ACCT-2702200,21,302035,Jaipur,50L+,Streaming Media,13735.59,
+FIN-01045,ACCT-2701723,36,682018,Kochi,6L - 10L,Diagnostic Lab,2952.26,
+FIN-01046,ACCT-2702373,61,560117,Bengaluru,50L+,Electronics Hub,91060.24,jeevika.loyal.1373@synth-blackout.example
+FIN-01047,ACCT-2701283,58,302039,Jaipur,50L+,Cloud SaaS,47185.49,
+FIN-01048,ACCT-2701803,41,682020,Kochi,6L - 10L,Home Essentials,2898.82,
+FIN-01049,ACCT-2701106,39,560066,Bengaluru,18L - 30L,Wellness Clinic,5767.79,
+FIN-01050,ACCT-2701762,37,682018,Kochi,< 3L,Artisan Coffee,1963.61,
+FIN-01051,ACCT-2701845,20,110001,Delhi,10L - 18L,Luxury Boutique,1100.54,rajeshri.gara.845@synth-blackout.example
+FIN-01052,ACCT-2701609,19,560114,Bengaluru,18L - 30L,Wellness Clinic,67861.57,
+FIN-01053,ACCT-2701457,27,600020,Chennai,6L - 10L,Wellness Clinic,2691.49,chasmum.jayaraman.457@synth-blackout.example
+FIN-01054,ACCT-2701224,34,682030,Kochi,10L - 18L,Luxury Boutique,1647.85,
+FIN-01055,ACCT-2701806,33,411045,Pune,3L - 6L,Home Essentials,659.66,
+FIN-01056,ACCT-2701768,49,400053,Mumbai,< 3L,Diagnostic Lab,1641.71,
+FIN-01057,ACCT-2701092,35,600113,Chennai,10L - 18L,Fine Dining,708.69,lipika.kohli.92@synth-blackout.example
+FIN-01058,ACCT-2701269,44,682018,Kochi,3L - 6L,Diagnostic Lab,926.89,
+FIN-01059,ACCT-2701936,22,560001,Bengaluru,< 3L,Electronics Hub,1962.9,
+FIN-01060,ACCT-2701718,20,110075,Delhi,< 3L,Electronics Hub,718.2,qushi.mahajan.718@synth-blackout.example
+FIN-01061,ACCT-2701784,36,110075,Delhi,6L - 10L,Artisan Coffee,861.89,
+FIN-01062,ACCT-2702367,41,600113,Chennai,3L - 6L,Fine Dining,3138.23,omisha.mishra.1367@synth-blackout.example
+FIN-01063,ACCT-2701111,20,411057,Pune,18L - 30L,Quick Service,1560.26,urishilla.menon.111@synth-blackout.example
+FIN-01064,ACCT-2702065,58,400112,Mumbai,10L - 18L,Artisan Coffee,29086.89,tripti.bawa.1065@synth-blackout.example
+FIN-01065,ACCT-2701047,67,302035,Jaipur,10L - 18L,Organic Grocery,19616.48,
+FIN-01066,ACCT-2701496,20,400053,Mumbai,3L - 6L,Specialty Pharmacy,500.82,
+FIN-01067,ACCT-2701158,20,411001,Pune,6L - 10L,Home Essentials,1502.44,
+FIN-01068,ACCT-2701646,32,560001,Bengaluru,3L - 6L,Diagnostic Lab,604.4,
+FIN-01069,ACCT-2701390,64,110097,Delhi,< 3L,Organic Grocery,43138.87,rishi.kala.390@synth-blackout.example
+FIN-01070,ACCT-2701743,28,411014,Pune,3L - 6L,Artisan Coffee,1507.31,daksha.nanda.743@synth-blackout.example
+FIN-01071,ACCT-2702201,61,110094,Delhi,10L - 18L,Organic Grocery,29178.91,
+FIN-01072,ACCT-2701422,58,400112,Mumbai,50L+,Luxury Boutique,79226.05,
+FIN-01073,ACCT-2701867,27,400053,Mumbai,18L - 30L,Luxury Boutique,9076.51,
+FIN-01074,ACCT-2702211,38,110048,Delhi,3L - 6L,Artisan Coffee,1524.25,
+FIN-01075,ACCT-2701954,71,500099,Hyderabad,< 3L,Quick Service,14280.75,warda.kota.954@synth-blackout.example
+FIN-01076,ACCT-2701618,42,500001,Hyderabad,6L - 10L,Fine Dining,3322.8,garima.gokhale.618@synth-blackout.example
+FIN-01077,ACCT-2701071,61,411091,Pune,< 3L,Diagnostic Lab,24352.6,mohini.dash.71@synth-blackout.example
+FIN-01078,ACCT-2701353,32,110001,Delhi,< 3L,Home Essentials,3286.32,edhitha.mangat.353@synth-blackout.example
+FIN-01079,ACCT-2701987,36,600096,Chennai,< 3L,Wellness Clinic,7816.1,
+FIN-01080,ACCT-2701485,41,500001,Hyderabad,6L - 10L,Artisan Coffee,744.32,anjali.ahluwalia.485@synth-blackout.example
+FIN-01081,ACCT-2701735,47,682016,Kochi,10L - 18L,Luxury Boutique,1478.62,
+FIN-01082,ACCT-2701391,71,400107,Mumbai,3L - 6L,Wellness Clinic,73924.04,qasim.mody.391@synth-blackout.example
+FIN-01083,ACCT-2701187,48,110001,Delhi,3L - 6L,Electronics Hub,1881.82,jeremiah.narayan.187@synth-blackout.example
+FIN-01084,ACCT-2701228,38,500016,Hyderabad,10L - 18L,Fine Dining,3828.95,eta.ramanathan.228@synth-blackout.example
+FIN-01085,ACCT-2701986,37,682016,Kochi,6L - 10L,Artisan Coffee,939.0,
+FIN-01086,ACCT-2701308,35,411001,Pune,18L - 30L,Home Essentials,1000.26,hemangini.dutta.308@synth-blackout.example
+FIN-01087,ACCT-2702131,34,411014,Pune,18L - 30L,Fine Dining,438.04,
+FIN-01088,ACCT-2701147,23,500034,Hyderabad,< 3L,Quick Service,3235.81,
+FIN-01089,ACCT-2702081,25,682020,Kochi,3L - 6L,Electronics Hub,1309.68,
+FIN-01090,ACCT-2702320,74,682042,Kochi,10L - 18L,EV Charging,92021.1,yadavi.dey.1320@synth-blackout.example
+FIN-01091,ACCT-2701902,27,600017,Chennai,6L - 10L,Artisan Coffee,6389.24,faris.ratti.902@synth-blackout.example
+FIN-01092,ACCT-2701079,20,110048,Delhi,6L - 10L,Quick Service,1187.06,
+FIN-01093,ACCT-2701572,36,110001,Delhi,10L - 18L,Wellness Clinic,872.42,zinal.gera.572@synth-blackout.example
+FIN-01094,ACCT-2701445,61,302039,Jaipur,18L - 30L,Specialty Pharmacy,65791.26,
+FIN-01095,ACCT-2702112,36,302015,Jaipur,6L - 10L,Wellness Clinic,640.96,
+FIN-01096,ACCT-2701014,19,682042,Kochi,3L - 6L,Specialty Pharmacy,90286.71,
+FIN-01097,ACCT-2701114,24,500016,Hyderabad,3L - 6L,Luxury Boutique,1146.95,dalbir.bansal.114@synth-blackout.example
+FIN-01098,ACCT-2702241,58,560119,Bengaluru,10L - 18L,Electronics Hub,51230.58,
+FIN-01099,ACCT-2702377,41,110048,Delhi,18L - 30L,Specialty Pharmacy,1101.12,
+FIN-01100,ACCT-2701166,27,411045,Pune,10L - 18L,Fine Dining,2361.55,oscar.sant.166@synth-blackout.example
+FIN-01101,ACCT-2701960,39,302015,Jaipur,10L - 18L,Quick Service,4142.56,
+FIN-01102,ACCT-2701243,43,600020,Chennai,3L - 6L,Electronics Hub,3467.35,
+FIN-01103,ACCT-2702119,74,110094,Delhi,30L - 50L,Electronics Hub,78019.84,
+FIN-01104,ACCT-2701332,35,110001,Delhi,< 3L,Luxury Boutique,438.38,theodore.bumb.332@synth-blackout.example
+FIN-01105,ACCT-2701040,33,682001,Kochi,10L - 18L,Home Essentials,3485.51,quincy.sood.40@synth-blackout.example
+FIN-01106,ACCT-2701349,61,600130,Chennai,18L - 30L,Organic Grocery,23688.14,
+FIN-01107,ACCT-2702281,20,110025,Delhi,< 3L,Fine Dining,662.14,
+FIN-01108,ACCT-2701883,31,411014,Pune,6L - 10L,Wellness Clinic,1333.05,yachana.palan.883@synth-blackout.example
+FIN-01109,ACCT-2702172,22,500001,Hyderabad,3L - 6L,Quick Service,1721.45,
+FIN-01110,ACCT-2701808,30,110048,Delhi,10L - 18L,Fine Dining,2257.54,oscar.wable.808@synth-blackout.example
+FIN-01111,ACCT-2702075,19,600128,Chennai,50L+,Electronics Hub,96751.32,jason.narula.1075@synth-blackout.example
+FIN-01112,ACCT-2702264,61,560114,Bengaluru,30L - 50L,Metro Transit,88543.31,zilmil.kamdar.1264@synth-blackout.example
+FIN-01113,ACCT-2701635,21,500034,Hyderabad,6L - 10L,Diagnostic Lab,939.44,
+FIN-01114,ACCT-2701525,58,560111,Bengaluru,30L - 50L,Cloud SaaS,28597.96,anmol.rajagopalan.525@synth-blackout.example
+FIN-01115,ACCT-2702041,34,682018,Kochi,18L - 30L,Electronics Hub,1004.93,
+FIN-01116,ACCT-2702137,21,500096,Hyderabad,6L - 10L,Cloud SaaS,42737.43,
+FIN-01117,ACCT-2701669,58,500099,Hyderabad,30L - 50L,Luxury Boutique,16922.36,aahana.gupta.669@synth-blackout.example
+FIN-01118,ACCT-2701077,21,682042,Kochi,< 3L,Metro Transit,55084.75,
+FIN-01119,ACCT-2701343,31,411045,Pune,6L - 10L,Home Essentials,1596.96,urmi.handa.343@synth-blackout.example
+FIN-01120,ACCT-2701782,71,682041,Kochi,50L+,Wellness Clinic,90690.53,
+FIN-01121,ACCT-2701091,41,302017,Jaipur,18L - 30L,Specialty Pharmacy,3502.05,
+FIN-01122,ACCT-2701966,28,500032,Hyderabad,6L - 10L,Artisan Coffee,1956.36,
+FIN-01123,ACCT-2702123,19,600129,Chennai,50L+,Metro Transit,61027.49,
+FIN-01124,ACCT-2701083,64,682044,Kochi,30L - 50L,Wellness Clinic,86738.19,
+FIN-01125,ACCT-2702337,49,600042,Chennai,3L - 6L,Home Essentials,2434.4,
+FIN-01126,ACCT-2701082,74,682041,Kochi,18L - 30L,Fine Dining,20176.11,
+FIN-01127,ACCT-2701344,61,411097,Pune,6L - 10L,Home Essentials,61413.74,
+FIN-01128,ACCT-2702046,20,500081,Hyderabad,6L - 10L,Diagnostic Lab,2387.69,
+FIN-01129,ACCT-2701323,23,110001,Delhi,< 3L,Electronics Hub,1094.45,
+FIN-01130,ACCT-2701107,34,302001,Jaipur,3L - 6L,Wellness Clinic,1848.44,
+FIN-01131,ACCT-2701315,20,560037,Bengaluru,3L - 6L,Fine Dining,1396.79,agastya.bera.315@synth-blackout.example
+FIN-01132,ACCT-2702108,39,560034,Bengaluru,6L - 10L,Electronics Hub,1059.55,
+FIN-01133,ACCT-2702250,39,400076,Mumbai,< 3L,Electronics Hub,1205.89,
+FIN-01134,ACCT-2701988,67,560117,Bengaluru,18L - 30L,Metro Transit,67945.09,
+FIN-01135,ACCT-2701478,67,400107,Mumbai,< 3L,Streaming Media,85475.9,dayita.kumar.478@synth-blackout.example
+FIN-01136,ACCT-2702176,32,400001,Mumbai,6L - 10L,Luxury Boutique,993.74,
+FIN-01137,ACCT-2701990,38,411001,Pune,6L - 10L,Fine Dining,1042.62,
+FIN-01138,ACCT-2701101,24,411018,Pune,6L - 10L,Home Essentials,802.61,
+FIN-01139,ACCT-2702089,34,682018,Kochi,18L - 30L,Home Essentials,1171.47,
+FIN-01140,ACCT-2702378,35,560001,Bengaluru,< 3L,Fine Dining,494.65,ranbir.khalsa.1378@synth-blackout.example
+FIN-01141,ACCT-2701413,21,600130,Chennai,3L - 6L,Diagnostic Lab,80051.6,kabir.peri.413@synth-blackout.example
+FIN-01142,ACCT-2702185,32,500016,Hyderabad,10L - 18L,Quick Service,2918.94,wahab.chaudhari.1185@synth-blackout.example
+FIN-01143,ACCT-2701184,58,600128,Chennai,18L - 30L,Artisan Coffee,95587.57,abdul.raju.184@synth-blackout.example
+FIN-01144,ACCT-2701947,39,110025,Delhi,10L - 18L,Fine Dining,953.08,
+FIN-01145,ACCT-2701916,43,600042,Chennai,< 3L,Quick Service,1573.69,onkar.chaudhari.916@synth-blackout.example
+FIN-01146,ACCT-2702094,23,302001,Jaipur,18L - 30L,Home Essentials,2816.51,zayan.prashad.1094@synth-blackout.example
+FIN-01147,ACCT-2701881,61,500098,Hyderabad,18L - 30L,Artisan Coffee,37139.54,
+FIN-01148,ACCT-2701193,31,400076,Mumbai,< 3L,Electronics Hub,1181.44,balhaar.nanda.193@synth-blackout.example
+FIN-01149,ACCT-2702044,21,110098,Delhi,50L+,EV Charging,77075.45,
+FIN-01150,ACCT-2701562,29,411045,Pune,3L - 6L,Home Essentials,1464.29,kai.nazareth.562@synth-blackout.example
+FIN-01151,ACCT-2702085,25,500016,Hyderabad,10L - 18L,Wellness Clinic,3182.05,
+FIN-01152,ACCT-2701484,67,400105,Mumbai,6L - 10L,Metro Transit,73613.16,
+FIN-01153,ACCT-2701204,71,560114,Bengaluru,50L+,Home Essentials,63049.8,
+FIN-01154,ACCT-2701540,32,411038,Pune,< 3L,Specialty Pharmacy,849.44,yagnesh.balan.540@synth-blackout.example
+FIN-01155,ACCT-2701813,20,500032,Hyderabad,10L - 18L,Quick Service,1533.47,
+FIN-01156,ACCT-2701022,61,302037,Jaipur,3L - 6L,Home Essentials,65017.99,
+FIN-01157,ACCT-2702227,22,411057,Pune,< 3L,Electronics Hub,281.24,
+FIN-01158,ACCT-2701205,58,110094,Delhi,18L - 30L,Cloud SaaS,51610.3,
+FIN-01159,ACCT-2701300,58,500098,Hyderabad,10L - 18L,Diagnostic Lab,40355.58,girish.khosla.300@synth-blackout.example
+FIN-01160,ACCT-2701472,20,560066,Bengaluru,6L - 10L,Specialty Pharmacy,1602.9,matthew.barad.472@synth-blackout.example
+FIN-01161,ACCT-2701537,28,411045,Pune,3L - 6L,Fine Dining,1143.09,
+FIN-01162,ACCT-2702344,29,400053,Mumbai,3L - 6L,Diagnostic Lab,2903.21,nisha.mander.1344@synth-blackout.example
+FIN-01163,ACCT-2701489,31,411014,Pune,10L - 18L,Diagnostic Lab,2219.77,
+FIN-01164,ACCT-2702193,71,682041,Kochi,10L - 18L,Flight Booking,31920.67,
+FIN-01165,ACCT-2701252,61,682044,Kochi,30L - 50L,Artisan Coffee,55811.94,
+FIN-01166,ACCT-2702074,31,500032,Hyderabad,6L - 10L,Artisan Coffee,1945.34,
+FIN-01167,ACCT-2702079,36,682016,Kochi,6L - 10L,Luxury Boutique,1028.83,
+FIN-01168,ACCT-2701658,38,400093,Mumbai,3L - 6L,Electronics Hub,1584.47,
+FIN-01169,ACCT-2701538,27,302015,Jaipur,18L - 30L,Diagnostic Lab,2443.87,tanish.mitra.538@synth-blackout.example
+FIN-01170,ACCT-2702197,39,302020,Jaipur,18L - 30L,Home Essentials,1238.3,
+FIN-01171,ACCT-2701909,67,500099,Hyderabad,18L - 30L,Diagnostic Lab,47569.89,
+FIN-01172,ACCT-2701157,22,560034,Bengaluru,3L - 6L,Electronics Hub,1081.44,
+FIN-01173,ACCT-2701062,27,500016,Hyderabad,< 3L,Organic Grocery,498.86,
+FIN-01174,ACCT-2701400,19,560114,Bengaluru,3L - 6L,Metro Transit,79431.94,diya.nagar.400@synth-blackout.example
+FIN-01175,ACCT-2701587,20,600017,Chennai,10L - 18L,Quick Service,3196.31,tejas.talwar.587@synth-blackout.example
+FIN-01176,ACCT-2702093,34,600017,Chennai,6L - 10L,Specialty Pharmacy,473.86,
+FIN-01177,ACCT-2701053,19,500099,Hyderabad,30L - 50L,Home Essentials,84692.63,
+FIN-01178,ACCT-2701213,44,600001,Chennai,6L - 10L,Fine Dining,1108.94,
+FIN-01179,ACCT-2701067,23,682001,Kochi,6L - 10L,Organic Grocery,5190.36,
+FIN-01180,ACCT-2701757,64,302035,Jaipur,3L - 6L,Streaming Media,60586.93,
+FIN-01181,ACCT-2701424,31,682018,Kochi,18L - 30L,Wellness Clinic,1127.02,
+FIN-01182,ACCT-2701162,40,500081,Hyderabad,6L - 10L,Luxury Boutique,977.31,
+FIN-01183,ACCT-2701032,36,302001,Jaipur,6L - 10L,Fine Dining,377.95,sneha.atwal.32@synth-blackout.example
+FIN-01184,ACCT-2701729,20,302004,Jaipur,6L - 10L,Electronics Hub,840.29,
+FIN-01185,ACCT-2701188,31,682018,Kochi,< 3L,Organic Grocery,1607.31,matthew.madan.188@synth-blackout.example
+FIN-01186,ACCT-2701633,38,110019,Delhi,< 3L,Fine Dining,408.43,
+FIN-01187,ACCT-2701870,39,560066,Bengaluru,6L - 10L,Specialty Pharmacy,2186.23,
+FIN-01188,ACCT-2701904,25,682018,Kochi,18L - 30L,Electronics Hub,854.72,
+FIN-01189,ACCT-2701844,74,110099,Delhi,30L - 50L,Cloud SaaS,75678.7,
+FIN-01190,ACCT-2701564,42,302017,Jaipur,6L - 10L,Quick Service,946.57,
+FIN-01191,ACCT-2701186,35,400093,Mumbai,3L - 6L,Quick Service,1263.68,
+FIN-01192,ACCT-2702187,41,500032,Hyderabad,3L - 6L,Wellness Clinic,2661.99,
+FIN-01193,ACCT-2701154,20,682001,Kochi,10L - 18L,Fine Dining,1084.08,guneet.chaudhary.154@synth-blackout.example
+FIN-01194,ACCT-2702133,35,560103,Bengaluru,6L - 10L,Artisan Coffee,4860.96,
+FIN-01195,ACCT-2701745,20,302001,Jaipur,6L - 10L,Diagnostic Lab,1637.76,ucchal.dhillon.745@synth-blackout.example
+FIN-01196,ACCT-2702009,55,400076,Mumbai,3L - 6L,Quick Service,4375.2,
+FIN-01197,ACCT-2701209,40,110019,Delhi,3L - 6L,Wellness Clinic,4056.22,
+FIN-01198,ACCT-2701286,38,302004,Jaipur,< 3L,Fine Dining,1306.72,
+FIN-01199,ACCT-2702059,20,400072,Mumbai,3L - 6L,Electronics Hub,740.57,
+FIN-01200,ACCT-2701522,26,560001,Bengaluru,10L - 18L,Quick Service,1364.82,
