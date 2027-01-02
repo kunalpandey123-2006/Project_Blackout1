@@ -83,6 +83,13 @@ def render() -> None:
             horizontal=True,
             key="univ_import_mode",
         )
+        save_disk = st.checkbox(
+            "Save uploaded datasets to local disk (default: off — keep in memory only)",
+            value=bool(st.session_state.get("save_datasets_to_disk", False)),
+            key="datasets_save_to_disk",
+            help="Privacy-by-default: uploaded sensitive datasets stay strictly in memory unless you explicitly enable disk saving.",
+        )
+        st.session_state.save_datasets_to_disk = save_disk
         uploaded_files = st.file_uploader(
             "Upload one or more datasets (max 50 MB each)",
             type=["csv", "xlsx", "xls", "json", "parquet", "db", "sqlite", "sqlite3"],
@@ -147,11 +154,11 @@ def render() -> None:
                     for fname, ext, raw in simple_files:
                         try:
                             if ext == ".csv":
-                                name, df, prof, _ = load_uploaded_csv(BytesIO(raw), fname, save_to_uploads=True)
+                                name, df, prof, _ = load_uploaded_csv(BytesIO(raw), fname, save_to_uploads=save_disk)
                             elif ext == ".json":
-                                name, df, prof, _ = load_json_data(raw, fname, save_to_uploads=True)
+                                name, df, prof, _ = load_json_data(raw, fname, save_to_uploads=save_disk)
                             elif ext == ".parquet":
-                                name, df, prof, _ = load_parquet_data(raw, fname, save_to_uploads=True)
+                                name, df, prof, _ = load_parquet_data(raw, fname, save_to_uploads=save_disk)
                             else:
                                 raise ValueError(f"Unsupported format {ext}")
                             new_ds[name] = df
@@ -163,7 +170,7 @@ def render() -> None:
                     for fname, (raw, sel_sheets) in excel_choices.items():
                         for sh in sel_sheets:
                             try:
-                                name, df, prof, _ = load_excel_sheet(raw, fname, sh, save_to_uploads=True)
+                                name, df, prof, _ = load_excel_sheet(raw, fname, sh, save_to_uploads=save_disk)
                                 new_ds[name] = df
                                 new_fmt[name] = prof["file_format"]
                                 loaded_names.append(f"{name} ({prof['rows']:,} rows)")

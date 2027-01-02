@@ -7,19 +7,57 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from dashboard.ui_helpers import (
+    perform_logout,
     render_kpi_card,
     render_page_banner,
     risk_badge_html,
     run_baseline_pipeline,
     style_plotly_fig,
 )
+from modules.auth_manager import fetch_user_analyses
 
 
 def render() -> None:
+    user = st.session_state.get("auth_user") or {}
+    user_name = user.get("full_name", "Analyst")
+    is_admin = str(user.get("role", "user")).lower() == "admin"
+
     render_page_banner(
         "BLACKOUT // SECURITY COMMAND OVERVIEW",
-        "Cross-Dataset Re-identification Risk Telemetry · INCURSION 2027 · Track: Firewall Zero (FZ-3)",
+        f"Welcome back, {user_name} · Detect. Analyse. Protect. · {('ADMIN' if is_admin else 'USER')} Workspace",
     )
+
+    # Personalized Account Summary Strip (RLS-scoped Supabase history)
+    if user.get("id") and st.session_state.get("auth_access_token"):
+        u_hist = fetch_user_analyses(
+            st.session_state.get("auth_access_token", ""),
+            st.session_state.get("auth_refresh_token", ""),
+            str(user["id"]),
+            limit=20,
+        )
+        completed_cnt = int((u_hist["analysis_status"] == "completed").sum()) if (not u_hist.empty and "analysis_status" in u_hist.columns) else 0
+        ds_analysed_cnt = int(u_hist["dataset_count"].sum()) if (not u_hist.empty and "dataset_count" in u_hist.columns) else 0
+
+        w1, w2, w3, w4, w5 = st.columns([2.2, 1.0, 1.0, 1.0, 0.8])
+        with w1:
+            st.markdown(
+                f"**Signed in as:** `{user_name}` ({user.get('email', '')})  \n"
+                f"Role: **`{'ADMIN' if is_admin else 'USER'}`** · Personal history protected by Supabase RLS."
+            )
+        w2.metric("Datasets Analysed", str(ds_analysed_cnt))
+        w3.metric("Analyses Completed", str(completed_cnt))
+        if w4.button("Upload CSV / Data", width="stretch", type="primary", key="ov_quick_upload"):
+            st.session_state["nav_target"] = "Dataset Management"
+            st.rerun()
+        if w5.button("Logout", width="stretch", key="ov_logout_btn"):
+            perform_logout()
+            st.rerun()
+
+        if not u_hist.empty:
+            with st.expander(f"Recent Personal Analysis History ({min(len(u_hist), 5)} shown)", expanded=False):
+                cols = [c for c in ["analysis_date", "dataset_name", "dataset_count", "risk_score", "mitigated_risk_score", "analysis_status"] if c in u_hist.columns]
+                st.dataframe(u_hist[cols].head(5), width="stretch", hide_index=True)
+        st.markdown("<div style='height:8px'></div>", unsafe_allow_html=True)
 
     risk = st.session_state.get("baseline_risk")
     pii = st.session_state.get("baseline_pii")

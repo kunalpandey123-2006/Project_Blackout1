@@ -17,6 +17,7 @@ from config import (
     SYNTHETIC_DIR,
     THEME_COLORS,
 )
+from modules.auth_manager import save_user_analysis
 from modules.copilot_engine import build_anonymized_zip_bytes, compute_dataset_fingerprint
 from modules.data_generator import generate_synthetic_datasets, load_saved_synthetic_datasets
 from modules.data_loader import build_column_roles_map, build_common_column_map
@@ -31,8 +32,10 @@ from modules.utility_analyzer import analyze_data_utility
 PLOTLY_COLORWAY = ["#8B5CF6", "#3B82F6", "#06B6D4", "#10B981", "#F59E0B", "#EF4444"]
 
 
-def inject_cyber_css(theme_mode: str = "Cyber Purple") -> None:
-    is_emerald = str(theme_mode).startswith("Emerald")
+def inject_cyber_css(theme_mode: str = "Cyber Cyan") -> None:
+    mode_s = str(theme_mode)
+    is_emerald = mode_s.startswith("Emerald")
+    is_cyan = mode_s.startswith("Cyber Cyan")
     if is_emerald:
         bg_base = "#050A09"
         glow_a = "rgba(16, 185, 129, 0.14)"
@@ -49,6 +52,22 @@ def inject_cyber_css(theme_mode: str = "Cyber Purple") -> None:
         sidebar_top = "#07100E"
         delta_color = "#6EE7B7"
         btn_text = "#050908"
+    elif is_cyan:
+        bg_base = "#04070F"
+        glow_a = "rgba(6, 182, 212, 0.14)"
+        glow_b = "rgba(30, 64, 175, 0.15)"
+        grid_line = "rgba(6, 182, 212, 0.045)"
+        accent = "#06B6D4"
+        accent_border = "rgba(34, 211, 238, 0.42)"
+        accent_glow = "rgba(6, 182, 212, 0.26)"
+        title_grad = "linear-gradient(90deg, #F8FAFC, #67E8F9, #38BDF8)"
+        hero_end = "rgba(12, 42, 72, 0.62)"
+        card_top = "#0B1328"
+        card_bot = "#060B17"
+        card_border = "#1B2E4E"
+        sidebar_top = "#050A16"
+        delta_color = "#67E8F9"
+        btn_text = "#031016"
     else:
         bg_base = "#070913"
         glow_a = "rgba(109, 40, 217, 0.14)"
@@ -368,7 +387,8 @@ def get_active_fingerprint(
     cmap = column_map if column_map is not None else st.session_state.get("column_map") or build_common_column_map(active_ds)
     roles = column_roles if column_roles is not None else st.session_state.get("column_roles") or build_column_roles_map(active_ds)
     k_val = int(mit_cfg.k_threshold) if mit_cfg is not None else int(st.session_state.get("k_threshold", DEFAULT_K_THRESHOLD))
-    cfg = mit_cfg if mit_cfg is not None else MitigationConfig(k_threshold=k_val, save_processed=True)
+    save_disk = bool(st.session_state.get("save_datasets_to_disk", False))
+    cfg = mit_cfg if mit_cfg is not None else MitigationConfig(k_threshold=k_val, save_processed=save_disk)
     ckeys = custom_linkage_keys if custom_linkage_keys is not None else (st.session_state.get("custom_linkage_keys") or [])
     return compute_dataset_fingerprint(
         active_ds,
@@ -407,6 +427,57 @@ def get_workflow_progress() -> Dict[str, bool]:
 
 def is_advanced_mode() -> bool:
     return str(st.session_state.get("ui_mode", "Simple Mode (Guided)")).startswith("Advanced")
+
+
+def _persist_history(
+    assessment_name: str,
+    datasets: Dict[str, pd.DataFrame],
+    orig_risk: Dict[str, Any],
+    mit_risk: Optional[Dict[str, Any]] = None,
+    utility_results: Optional[Dict[str, Any]] = None,
+    mitigation_config: Optional[Dict[str, Any]] = None,
+) -> Any:
+    """Save metadata-only analysis history to Supabase (when signed in) or local SQLite fallback."""
+    auth_user = st.session_state.get("auth_user")
+    at = st.session_state.get("auth_access_token", "")
+    rt = st.session_state.get("auth_refresh_token", "")
+    if auth_user and at and rt:
+        rec_id = save_user_analysis(
+            access_token=at,
+            refresh_token=rt,
+            user_profile=auth_user,
+            dataset_name=assessment_name,
+            datasets=datasets,
+            orig_risk=orig_risk,
+            mit_risk=mit_risk,
+            utility_results=utility_results,
+        )
+        st.session_state.pop("user_history_cache", None)
+        return rec_id
+    return save_assessment(
+        assessment_name=assessment_name,
+        datasets=datasets,
+        orig_risk=orig_risk,
+        mit_risk=mit_risk,
+        utility_results=utility_results,
+        mitigation_config=mitigation_config,
+    )
+
+
+def perform_logout() -> None:
+    """Revoke Supabase session and wipe all user-specific session data safely."""
+    from modules.auth_manager import sign_out_user
+
+    user = st.session_state.get("auth_user") or {}
+    sign_out_user(
+        st.session_state.get("auth_access_token", ""),
+        st.session_state.get("auth_refresh_token", ""),
+        user_id=str(user.get("id", "")),
+        email=str(user.get("email", "")),
+    )
+    for k in list(st.session_state.keys()):
+        st.session_state.pop(k, None)
+    st.session_state.auth_flash_success = "You have been logged out securely."
 
 
 def run_baseline_pipeline(save_history: bool = False) -> None:
@@ -473,7 +544,7 @@ def run_baseline_pipeline(save_history: bool = False) -> None:
     st.session_state.baseline_risk = risk_res
 
     if save_history:
-        save_assessment(
+        _persist_history(
             assessment_name=st.session_state.get("assessment_name", "Privacy Assessment"),
             datasets=datasets,
             orig_risk=risk_res,
@@ -535,7 +606,7 @@ def run_mitigation_pipeline(cfg: MitigationConfig, save_history: bool = True, fo
         st.session_state.last_report_sig = None
 
     if save_history:
-        save_assessment(
+        _persist_history(
             assessment_name=st.session_state.get("assessment_name", "Mitigated Assessment"),
             datasets=datasets,
             orig_risk=baseline_risk,
@@ -569,7 +640,8 @@ def run_full_auto_pipeline(
         return {"reused": False, "fingerprint": "", "history_id": None, "pdf_path": None}
 
     k_val = int(mit_cfg.k_threshold) if mit_cfg is not None else int(st.session_state.get("k_threshold", DEFAULT_K_THRESHOLD))
-    cfg = mit_cfg if mit_cfg is not None else MitigationConfig(k_threshold=k_val, save_processed=True)
+    save_disk = bool(st.session_state.get("save_datasets_to_disk", False))
+    cfg = mit_cfg if mit_cfg is not None else MitigationConfig(k_threshold=k_val, save_processed=save_disk)
     cmap = column_map if column_map is not None else build_common_column_map(datasets)
     roles = column_roles if column_roles is not None else build_column_roles_map(datasets)
     ckeys = list(custom_linkage_keys) if custom_linkage_keys is not None else []
@@ -655,7 +727,7 @@ def run_full_auto_pipeline(
 
     history_id = None
     if save_history:
-        history_id = save_assessment(
+        history_id = _persist_history(
             assessment_name=label,
             datasets=datasets,
             orig_risk=st.session_state.baseline_risk,

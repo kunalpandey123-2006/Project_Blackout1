@@ -9,6 +9,7 @@ and PDF/ZIP exports directly on the home screen.
 from __future__ import annotations
 
 import hashlib
+import html
 from io import BytesIO
 from pathlib import Path
 from typing import Any, Dict, List
@@ -576,14 +577,15 @@ def _ingest_selected_files(
     loaded_names: List[str] = []
     errors: List[str] = []
 
+    save_disk = bool(st.session_state.get("save_datasets_to_disk", False))
     for fname, ext, raw in simple_files:
         try:
             if ext == ".csv":
-                name, df, prof, _ = load_uploaded_csv(BytesIO(raw), fname, save_to_uploads=True)
+                name, df, prof, _ = load_uploaded_csv(BytesIO(raw), fname, save_to_uploads=save_disk)
             elif ext == ".json":
-                name, df, prof, _ = load_json_data(raw, fname, save_to_uploads=True)
+                name, df, prof, _ = load_json_data(raw, fname, save_to_uploads=save_disk)
             elif ext == ".parquet":
-                name, df, prof, _ = load_parquet_data(raw, fname, save_to_uploads=True)
+                name, df, prof, _ = load_parquet_data(raw, fname, save_to_uploads=save_disk)
             else:
                 raise ValueError(f"Unsupported format {ext}")
             new_ds[name] = df
@@ -595,7 +597,7 @@ def _ingest_selected_files(
     for fname, (raw, sel_sheets) in excel_choices.items():
         for sh in sel_sheets:
             try:
-                name, df, prof, _ = load_excel_sheet(raw, fname, sh, save_to_uploads=True)
+                name, df, prof, _ = load_excel_sheet(raw, fname, sh, save_to_uploads=save_disk)
                 new_ds[name] = df
                 new_fmt[name] = prof["file_format"]
                 loaded_names.append(name)
@@ -628,6 +630,12 @@ def _render_attachment_panel() -> None:
             ["Replace active workspace", "Append to active workspace"],
             horizontal=True,
             key="chat_upload_mode",
+        )
+        st.checkbox(
+            "Save uploaded datasets to local disk (default: off — keep in memory only)",
+            value=False,
+            key="save_datasets_to_disk",
+            help="Privacy-by-default: uploaded files stay in memory unless you explicitly opt in.",
         )
         files = st.file_uploader(
             "Drop one or more databases / spreadsheets / CSV files here",
@@ -746,6 +754,8 @@ def render() -> None:
     messages = _ensure_chat_history()
 
     # Sleek Chatbot Hero Header
+    auth_user = st.session_state.get("auth_user") or {}
+    greet = f"Welcome, {html.escape(str(auth_user['full_name']))} · " if auth_user.get("full_name") else ""
     risk = st.session_state.get("baseline_risk")
     badge_html = risk_badge_html(risk["overall_classification"]) if risk else ""
     mit_risk = st.session_state.get("mitigated_risk")
@@ -759,7 +769,7 @@ def render() -> None:
                 <div>
                     <div class="pb-title" style="font-size:1.75rem;">PROJECT BLACKOUT // PRIVACY COPILOT</div>
                     <div class="pb-subtitle">
-                        Upload once → auto-runs PII, linkage, risk, mitigation, utility &amp; PDF/ZIP in one go (cached) · Click <b>☰</b> for all pages
+                        {greet}Detect. Analyse. Protect. · Upload once → auto-runs full pipeline (cached) · Click <b>☰</b> for all pages
                     </div>
                 </div>
                 <div style="font-size:0.82rem; color:#CBD5E1;">
