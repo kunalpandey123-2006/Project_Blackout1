@@ -72,11 +72,11 @@ def _inject_auth_css() -> None:
             font-size: 0.84rem;
             margin-top: 6px;
         }
-        .pb-auth-card {
+        [data-testid="stForm"] {
             background: linear-gradient(165deg, rgba(11,18,36,0.94), rgba(6,10,20,0.96));
             border: 1px solid rgba(34,211,238,0.28);
             border-radius: 16px;
-            padding: 20px 22px 16px 22px;
+            padding: 20px 22px 18px 22px;
             box-shadow: 0 18px 46px rgba(0,0,0,0.55);
         }
         .pb-auth-foot {
@@ -105,9 +105,12 @@ def _inject_auth_css() -> None:
         }
         .stTabs [data-baseweb="tab"] {
             border-radius: 999px;
-            padding: 6px 18px;
+            padding: 8px 18px;
             color: #CBD5E1;
             font-weight: 600;
+        }
+        .stTabs [data-baseweb="tab-highlight"] {
+            display: none;
         }
         .stTabs [aria-selected="true"] {
             background: rgba(6,182,212,0.16) !important;
@@ -154,7 +157,6 @@ def _store_authenticated_session(result: dict, remember_session: bool = True) ->
 
 
 def _render_unconfigured_notice() -> None:
-    st.markdown('<div class="pb-auth-card">', unsafe_allow_html=True)
     st.error("Supabase Authentication is not configured yet.")
     st.markdown(
         """
@@ -173,11 +175,9 @@ def _render_unconfigured_notice() -> None:
         4. **Restart / Rerun** this page — the Login & Sign Up portal activates immediately.
         """
     )
-    st.markdown("</div>", unsafe_allow_html=True)
 
 
 def _render_password_recovery_screen() -> None:
-    st.markdown('<div class="pb-auth-card">', unsafe_allow_html=True)
     st.markdown("### Set a New Password")
     st.caption(f"Recovery verified for **{st.session_state.get('recovery_email', 'your account')}**.")
     show_pw = st.checkbox("Show password", key="rec_show_pw")
@@ -202,7 +202,6 @@ def _render_password_recovery_screen() -> None:
         for k in ("auth_recovery_mode", "recovery_access_token", "recovery_refresh_token", "recovery_email"):
             st.session_state.pop(k, None)
         st.rerun()
-    st.markdown("</div>", unsafe_allow_html=True)
 
 
 def render_auth_gate() -> None:
@@ -241,7 +240,6 @@ def render_auth_gate() -> None:
             _render_password_recovery_screen()
             return
 
-        st.markdown('<div class="pb-auth-card">', unsafe_allow_html=True)
         tab_login, tab_signup, tab_forgot = st.tabs(["Login", "Sign Up", "Forgot Password"])
 
         # --- TAB 1: LOGIN ---
@@ -321,8 +319,6 @@ def render_auth_gate() -> None:
                     st.success(res["message"])
                 else:
                     st.error(res["message"])
-
-        st.markdown("</div>", unsafe_allow_html=True)
 
         st.markdown(
             """
