@@ -464,6 +464,47 @@ def _persist_history(
     )
 
 
+def reset_workspace_state() -> None:
+    """Clear active loaded datasets, cached analysis/reports, and uploader state without logging out."""
+    from pathlib import Path
+
+    # Remove any temporary SQLite copies cached during this session
+    for k in list(st.session_state.keys()):
+        if str(k).startswith("chat_sq_tmp_") or str(k).startswith("sqlite_tmp_"):
+            tmp_val = st.session_state.pop(k, None)
+            if tmp_val:
+                try:
+                    Path(str(tmp_val)).unlink(missing_ok=True)
+                except Exception:
+                    pass
+
+    st.session_state.datasets = {}
+    st.session_state.dataset_formats = {}
+    st.session_state.column_map = {}
+    st.session_state.column_roles = {}
+    st.session_state.custom_linkage_keys = []
+    st.session_state.sample_expected = None
+    st.session_state.assessment_name = "New Privacy Assessment"
+    st.session_state.baseline_pii = None
+    st.session_state.baseline_linkage = None
+    st.session_state.baseline_risk = None
+    st.session_state.mitigation_results = None
+    st.session_state.mitigated_pii = None
+    st.session_state.mitigated_linkage = None
+    st.session_state.mitigated_risk = None
+    st.session_state.utility_results = None
+    st.session_state.pdf_report = None
+    st.session_state.anonymized_zip_bytes = None
+    st.session_state.pipeline_cache = {}
+    st.session_state.last_pipeline_fingerprint = None
+    st.session_state.last_mitigation_fingerprint = None
+    st.session_state.last_report_sig = None
+    st.session_state.last_chat_upload_sig = None
+    # Bump uploader nonce so Streamlit clears files retained inside st.file_uploader
+    st.session_state.chat_uploader_nonce = int(st.session_state.get("chat_uploader_nonce", 0)) + 1
+    st.session_state.initialized = True
+
+
 def perform_logout() -> None:
     """Revoke Supabase session and wipe all user-specific session data safely."""
     from modules.auth_manager import sign_out_user

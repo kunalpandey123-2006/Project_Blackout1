@@ -21,6 +21,7 @@ import streamlit as st
 
 from dashboard.ui_helpers import (
     get_active_fingerprint,
+    reset_workspace_state,
     risk_badge_html,
     run_baseline_pipeline,
     run_full_auto_pipeline,
@@ -425,6 +426,7 @@ def _handle_user_prompt(prompt: str) -> None:
     intent = classify_copilot_intent(prompt)
 
     if intent == "clear_chat":
+        reset_workspace_state()
         st.session_state.chat_messages = []
         st.session_state.chat_pending_mitigation = False
         _ensure_chat_history()
@@ -637,11 +639,12 @@ def _render_attachment_panel() -> None:
             key="save_datasets_to_disk",
             help="Privacy-by-default: uploaded files stay in memory unless you explicitly opt in.",
         )
+        uploader_nonce = int(st.session_state.get("chat_uploader_nonce", 0))
         files = st.file_uploader(
             "Drop one or more databases / spreadsheets / CSV files here",
             type=["csv", "xlsx", "xls", "json", "parquet", "db", "sqlite", "sqlite3"],
             accept_multiple_files=True,
-            key="chat_universal_uploader",
+            key=f"chat_universal_uploader_{uploader_nonce}",
         )
 
         excel_choices: Dict[str, tuple[bytes, list[str]]] = {}
@@ -745,7 +748,7 @@ def _render_attachment_panel() -> None:
         if c_demo.button("Load 3 Demo Sample Datasets (HR · Finance · Security)", width="stretch", key="chat_load_demo_btn"):
             _handle_user_prompt("Load sample data")
             st.rerun()
-        if c_clr.button("Clear Chat History", width="stretch", key="chat_clear_btn"):
+        if c_clr.button("Clear Chat & Loaded Data", width="stretch", key="chat_clear_btn"):
             _handle_user_prompt("clear chat")
             st.rerun()
 
@@ -757,7 +760,7 @@ def render() -> None:
     auth_user = st.session_state.get("auth_user") or {}
     greet = f"Welcome, {html.escape(str(auth_user['full_name']))} · " if auth_user.get("full_name") else ""
     risk = st.session_state.get("baseline_risk")
-    badge_html = risk_badge_html(risk["overall_classification"]) if risk else ""
+    badge_html = risk_badge_html(risk["overall_classification"]) if risk else "<span style='color:#94A3B8;'>Empty — upload data</span>"
     mit_risk = st.session_state.get("mitigated_risk")
     mit_chip = f" &nbsp;→&nbsp; Mitigated: {risk_badge_html(mit_risk['overall_classification'])}" if mit_risk else ""
     cached_chip = " &nbsp;·&nbsp; <span style='color:#10B981;font-weight:700;'>CACHED</span>" if _has_cached_full_result() else ""

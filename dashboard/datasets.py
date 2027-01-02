@@ -90,11 +90,12 @@ def render() -> None:
             help="Privacy-by-default: uploaded sensitive datasets stay strictly in memory unless you explicitly enable disk saving.",
         )
         st.session_state.save_datasets_to_disk = save_disk
+        ds_uploader_nonce = int(st.session_state.get("chat_uploader_nonce", 0))
         uploaded_files = st.file_uploader(
             "Upload one or more datasets (max 50 MB each)",
             type=["csv", "xlsx", "xls", "json", "parquet", "db", "sqlite", "sqlite3"],
             accept_multiple_files=True,
-            key="universal_uploader",
+            key=f"universal_uploader_{ds_uploader_nonce}",
         )
 
         # Interactive worksheet / table selectors before final import
