@@ -206,3 +206,56 @@ def test_admin_authorization_and_self_lockout_guard():
         ok, msg = am.admin_set_user_access("at", "rt", active_admin, "u-2", False)
     assert ok is True
     assert "suspended" in msg.lower()
+
+
+def test_google_oauth_pkce_start_complete_and_replay_protection():
+    fake_storage = {}
+
+    class _FakeStorage:
+        def get_item(self, k):
+            return fake_storage.get(k)
+
+        def set_item(self, k, v):
+            fake_storage[k] = v
+
+    user_obj = SimpleNamespace(id="g-1", email="googleuser@example.com", user_metadata={"full_name": "Google User"})
+    sess_obj = SimpleNamespace(access_token="g-at", refresh_token="g-rt")
+    client, _ = _make_fake_client(
+        auth_response=SimpleNamespace(user=user_obj, session=sess_obj),
+        table_rows=[{"id": "g-1", "full_name": "Google User", "email": "googleuser@example.com", "role": "user", "is_active": True}],
+    )
+    client.auth._storage_key = "sb-test-auth-token"
+    client.auth._storage = _FakeStorage()
+
+    def _fake_oauth(creds):
+        fake_storage["sb-test-auth-token-code-verifier"] = "secret-verifier-123"
+        return SimpleNamespace(url=f"https://example.supabase.co/auth/v1/authorize?provider=google&redirect_to={creds['options']['redirect_to']}")
+
+    client.auth.sign_in_with_oauth.side_effect = _fake_oauth
+
+    with (
+        patch.object(am, "create_supabase_client", return_value=client),
+        patch.object(am, "get_supabase_config", return_value=("https://example.supabase.co", "anon", "https://projectblackout1.streamlit.app/")),
+    ):
+        started = am.start_google_oauth()
+        assert started["ok"] is True
+        assert started["url"].startswith("https://")
+        assert "pb_state=" in started["url"]
+
+        # Valid callback exchanges code WITH matching server-side PKCE code_verifier
+        done = am.complete_google_oauth("auth-code-999", started["state_id"])
+        assert done["ok"] is True
+        assert done["user"]["role"] == "user"
+        assert done["user"]["email"] == "googleuser@example.com"
+        client.auth.exchange_code_for_session.assert_called_once_with(
+            {"auth_code": "auth-code-999", "code_verifier": "secret-verifier-123"}
+        )
+
+        # Replay with the same state_id MUST fail (one-time-use verifier popped!)
+        replay = am.complete_google_oauth("auth-code-999", started["state_id"])
+        assert replay["ok"] is False
+        assert "expired" in replay["message"].lower()
+
+        # Unknown state_id fails cleanly without exchanging code
+        missing = am.complete_google_oauth("auth-code-999", "bogus-state")
+        assert missing["ok"] is False
